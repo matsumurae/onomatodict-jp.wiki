@@ -26,7 +26,7 @@ Welcome to Onomatodict wiki!
 
 - [[Koso-Koso / こそこそ|こそこそ---koso-koso-(en)]]
 - [[Kuru / くるっ (No sound)|くるっ---kuru-(en)]]
-- [[キョロキョロ|キョロキョロ---kyoro-kyoro-(en)]]
+- [[Kyoro-Kyoro / キョロキョロ|キョロキョロ---kyoro-kyoro-(en)]]
 
 ## N
 
