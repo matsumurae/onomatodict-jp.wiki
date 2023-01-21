@@ -44,9 +44,9 @@
 
 ## S
 
-- Sa / さっ (Sin audio)
-- Subaboo / スバブー (Sin audio)
-- Suu / すぅー (Sin audio)
+- [[Sa / さっ (Sin audio)|さっ---sa-(es)]]
+- [[Subaboo / スバブー (Sin audio)|スバブー---subaboo-(es)]]
+- [[Suu / すぅー (Sin audio)|すぅー---suu-(es)]]
 
 ## Z
 
