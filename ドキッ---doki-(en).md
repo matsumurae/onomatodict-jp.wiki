@@ -10,6 +10,7 @@
 
 - **Type:** Gijougo (擬情語)
 - **Category:** Feeling.
+- **Onomatopoeia:** BA-DUMP.
 - **Equivalent:** thump; to jump (fear).
 
 **Usage**
