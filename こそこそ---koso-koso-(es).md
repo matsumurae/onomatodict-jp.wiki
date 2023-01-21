@@ -12,6 +12,7 @@ Escucha el audio [aquí](http://assets.languagepod101.com/dictionary/japanese/au
 
 - **Tipo:** Giyougo (擬容語)
 - **Categoría:** Hablar.
+- **Onomatopeya:** "escapa; secretamente; escapa secretamente; arrastrarse arrastrarse; se escabulle".
 - **Equivalencia:** Escabullirse; Frotarse; Moverse sigilosamente.
 
 **Uso**
