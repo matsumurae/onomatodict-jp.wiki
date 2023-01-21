@@ -9,6 +9,7 @@
 
 - **Tipo:** Gijougo (擬情語)
 - **Categoría:** Sentimiento.
+- **Onomatopeya:** BA-DUMP BA-DUMP.
 - **Equivalente:** pum-pum.
 
 **Uso**
