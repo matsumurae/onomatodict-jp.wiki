@@ -14,4 +14,4 @@
 #### D
 
 - [[English ドキドキ|ドキドキ----doki-doki-(en)]] · [[Español ドキドキ|ドキドキ----doki-doki-(es)]]
-- [[English ドキッ|ドキッ----doki-(en)]] · [[Español ドキッ|ドキッ----doki-(es)]]
+- [[English ドキッ|ドキッ---doki-(en)]] · [[Español ドキッ|ドキッ---doki-(es)]]
