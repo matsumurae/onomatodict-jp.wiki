@@ -2,4 +2,9 @@
 
 ---
 
-**About page:** [[English|About]] · [[Spanish|Sobre Onomatodict]]
+**About:** [[English|About]] · [[Spanish|Sobre Onomatodict]]
+
+**Resources:** [[English|Resources]] · [[Spanish|Recursos]]
+
+---
+
