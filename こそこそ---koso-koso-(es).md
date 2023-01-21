@@ -20,7 +20,7 @@ Escucha el audio [aquí](http://assets.languagepod101.com/dictionary/japanese/au
 ~ actuar de manera sospechosa.
 
 〜（と）携帯を見っている
-~ mirar en secreto el teléfono (propio).
+~ mirar en secreto el teléfono (de otro).
 
 〜（と）出ていく
 ~ escabullirse (de un lugar).
