@@ -18,6 +18,7 @@ This is where the info was taken from.
 - [Wandering tanuki's onomatopoeia list](https://wanderingtanuki.com/manga-onomatopoeia-sound-effects/)
 - [Japanpowered's manga sound effect](https://www.japanpowered.com/anime-articles/manga-sound-effect-guide)
 - [The jaded network (Wayback machine)](https://web.archive.org/web/20221120054819/http://thejadednetwork.com/sfx/)
+- [Japanese SFX list](https://web.archive.org/web/20210208124255/http://japan-and-me.com/japanese-sfx/)
 - [1000 Japanese Onomatopoeia (Amazon)](https://www.amazon.es/1000-Japanese-Onomatopoeia-William-Lange/dp/949272216X/ref=sr_1_1?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=32I68HTUGH8BW&keywords=japanese+onomatopoeia&qid=1674067064&sprefix=japanese+onomatopoeia%2Caps%2C170&sr=8-1)
 
 #### Japanese
