@@ -1,15 +1,17 @@
 Welcome to Onomatodict wiki!
 
+# Available words
+
 ## D
 
-- Doo / ドオ
+- Doo / ドオ (No sound)
 - Doki-Doki / ドキドキ
-- Doki / ドキッ
-- Dokin / どきん
+- Doki / ドキッ (No sound)
+- Dokin / どきん (No sound)
 
 ## F
 
-- Fu / フッ
+- Fu / フッ (No sound)
 
 ## G
 
@@ -22,7 +24,7 @@ Welcome to Onomatodict wiki!
 ## K
 
 - Koso-Koso / こそこそ
-- Kuru / くるっ
+- Kuru / くるっ (No sound)
 
 ## N
 
@@ -30,20 +32,20 @@ Welcome to Onomatodict wiki!
 - Nico-Nico / にこにこ
 - Nihee~ / にへー
 - Niya-Niya / にやにや
-- Nume-Nume / ヌメヌメ
+- Nume-Nume / ヌメヌメ (No sound)
 - Nura-Nura / ぬらぬら
 - Nuru-Nuru / ヌルヌル
-- Nurutto / ぬるっと
+- Nurutto / ぬるっと (No sound)
 
 ## P
 
-- Pikon / ピコーン
+- Pikon / ピコーン (No sound)
 
 ## S
 
-- Sa / さっ
-- Subaboo / スバブー
-- Suu / すぅー
+- Sa / さっ (No sound)
+- Subaboo / スバブー (No sound)
+- Suu / すぅー (No sound)
 
 ## Z
 
