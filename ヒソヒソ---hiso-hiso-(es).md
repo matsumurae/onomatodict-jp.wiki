@@ -1,6 +1,6 @@
 ![hiso-hiso](https://blog-imgs-61-origin.fc2.com/m/i/s/misheep/20141112193425dfb.jpg)
 
-Listen the audio [here](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ヒソヒソ)
+Escucha el audio [aquí](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ヒソヒソ)
 
 **Relacionado**
 - Koso-Koso / こそこそ
