@@ -38,7 +38,14 @@
 
 #### N
 
-
+- **なみなみ** [[English|なみなみ---nami-nami-(en)]] · [[Español|なみなみ---nami-nami-(es)]]
+- **にこにこ** [[English|にこにこ---nico-nico-(en)]] · [[Español|にこにこ---nico-nico-(es)]]
+- **にへー** [[English|にへー---nihee-(en)]] · [[Español|にへー---nihee-(es)]]
+- **にやにや** [[English|にやにや---niya-niya-(en)]] · [[Español|にやにや---niya-niya-(es)]]
+- **ヌメヌメ** [[English|ヌメヌメ---nume-nume-(en)]] · [[Español|ヌメヌメ---nume-nume-(es)]]
+- **ぬらぬら** [[English|ぬらぬら---nura-nura-(en)]] · [[Español|ぬらぬら---nura-nura-(es)]]
+- **ヌルヌル** [[English|ヌルヌル---nuru-nuru-(en)]] · [[Español|ヌルヌル---nuru-nuru-(es)]]
+- **ぬるっと** [[English|ぬるっと---nurutto-(en)]] · [[Español|ぬるっと---nurutto-(es)]]
 
 #### P
 
