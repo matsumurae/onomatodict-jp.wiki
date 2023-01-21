@@ -1,5 +1,5 @@
-[[English|Home]] · [[Spanish|Inicio]]
+[[English homepage|Home]] · [[Spanish homepage|Inicio]]
 
 ---
 
-**WIP**
+About · [[English|About]] · [[Spanish|Sobre Onomatodict]]
