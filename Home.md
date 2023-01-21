@@ -2,7 +2,7 @@ Welcome to Onomatodict wiki!
 
 # Available words
 
-## B
+## B
 
 - [[びくっ / Biku|びくっ---biku-(en)]]
 
