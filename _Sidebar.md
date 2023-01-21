@@ -1,4 +1,4 @@
-[[English|Home]] · [[Spanish|Principal]]
+[[English|Home]] · [[Spanish|Inicio]]
 
 ---
 
