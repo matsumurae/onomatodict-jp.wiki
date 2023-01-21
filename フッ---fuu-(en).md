@@ -3,8 +3,6 @@
 **Related**
 - Suu / すぅー
 
-### English
-
 > 1. Sigh.
 > 2. Exhale sound (smoking).
 
