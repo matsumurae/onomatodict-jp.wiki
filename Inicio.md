@@ -4,7 +4,7 @@
 
 ## D
 
-- [[Doki-Doki / ドキドキ|ドキドキ----doki-doki-(es)]]
+- [[Doki-Doki / ドキドキ|ドキドキ----doki-doki-%28es%29]]
 - [[Doki / ドキッ (Sin audio)|キッ---doki-(es)]]
 - [[Dokin / どきん (Sin audio)|どきん---dokin-(es)]]
 - [[Doo / ドオ (Sin audio)|ドオ---doo-(es)]]
