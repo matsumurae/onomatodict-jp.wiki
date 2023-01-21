@@ -4,6 +4,7 @@
 
 - **Type:** Giyougo (擬容語)
 - **Category:** movement.
+- **Onomatopoeia:** "glance glance".
 - **Equivalent:** restlessly; nervously.
 
 **Usage**
