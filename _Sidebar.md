@@ -35,3 +35,19 @@
 
 - **こそこそ** [[English|こそこそ---koso-koso-(en)]] · [[Español|こそこそ---koso-koso-(es)]]
 - **くるっ** [[English|くるっ---kuru-(en)]] · [[Español|くるっ---kuru-(es)]]
+
+#### N
+
+
+
+#### P
+
+- **ピコーン** [[English|ピコーン---pikon-(en)]] · [[Español|ピコーン---pikon-(es)]]
+
+#### S
+
+
+
+#### Z
+
+- **ピコーン** [[English|ズボンッ---zubon-(en)]] · [[Español|ズボンッ---zubon-(es)]]
