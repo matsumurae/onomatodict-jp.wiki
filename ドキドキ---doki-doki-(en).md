@@ -1,5 +1,3 @@
-## Doki-Doki / ドキドキ
-
 ![doki-doki](https://1.bp.blogspot.com/-9MUlrWFUpqs/Wn0zakGO9qI/AAAAAAAABP0/bacnw1KeRGEMBLco0joUrecPS55JBP8gQCLcBGAs/s320/dokidoki.jpg)
 ![doki-doki](https://magmix.jp/wp-content/uploads/2021/02/210211-purena-04.jpg)
 
