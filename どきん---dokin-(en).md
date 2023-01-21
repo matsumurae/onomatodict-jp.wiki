@@ -9,6 +9,7 @@
 
 - **Type:** Gijougo (擬情語)
 - **Category:** Feeling.
+- **Onomatopoeia:** BA-DUMP BA-DUMP.
 - **Equivalent:** thump-thump.
 
 **Usage**
