@@ -2,6 +2,10 @@
 
 # Palabras disponibles
 
+## B
+
+- [[びくっ / Biku|びくっ---biku-(es)]]
+
 ## D
 
 - [[Doki-Doki / ドキドキ|ドキドキ----doki-doki-(es)]]
