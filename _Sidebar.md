@@ -21,3 +21,7 @@
 #### F
 
 - **フッ** [[English|フッ---fuu-(en)]] · [[Español|フッ---fuu-(es)]]
+
+#### G
+
+- **ギュニュッ** [[English|ギュニュッ---gyunyu-(en)]] · [[Español|ギュニュッ---gyunyu-(es)]]
