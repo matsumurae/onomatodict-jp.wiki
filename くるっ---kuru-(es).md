@@ -7,6 +7,7 @@
 
 - **Tipo:** Giyougo (擬容語)
 - **Categoría:** movimiento.
+- **Onomatopeya:** girarse.
 - **Equivalencia:** Darse la vuelta; girarse rápidamente; giro completo; entorno ligero; redondo y encantador.
 
 **Uso**
