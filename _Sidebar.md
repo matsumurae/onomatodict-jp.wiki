@@ -13,7 +13,7 @@
 
 #### D
 
-- [[English ドキドキ|ドキドキ----doki-doki-(en)]] · [[Español ドキドキ|ドキドキ----doki-doki-(es)]]
-- [[English ドキッ|ドキッ---doki-(en)]] · [[Español ドキッ|ドキッ---doki-(es)]]
-- [[English どきん|どきん---dokin-(en)]] · [[Español どきん|どきん---dokin-(es)]]
-- [[English ドオ|ドオ---doo-(en)]] · [[Español ドオ|ドオ---doo-(es)]]
+- **ドキドキ** [[English|ドキドキ----doki-doki-(en)]] · [[Español|ドキドキ----doki-doki-(es)]]
+- **ドキッ** [[English|ドキッ---doki-(en)]] · [[Español|ドキッ---doki-(es)]]
+- **どきん** [[English|どきん---dokin-(en)]] · [[Español|どきん---dokin-(es)]]
+- **ドオ** [[English|ドオ---doo-(en)]] · [[Español|ドオ---doo-(es)]]
