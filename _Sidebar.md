@@ -17,3 +17,7 @@
 - **ドキッ** [[English|ドキッ---doki-(en)]] · [[Español|ドキッ---doki-(es)]]
 - **どきん** [[English|どきん---dokin-(en)]] · [[Español|どきん---dokin-(es)]]
 - **ドオ** [[English|ドオ---doo-(en)]] · [[Español|ドオ---doo-(es)]]
+
+#### F
+
+- **フッ** [[English|フッ---fuu-(en)]] · [[Español|フッ---fuu-(es)]]
