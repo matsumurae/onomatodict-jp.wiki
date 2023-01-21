@@ -46,9 +46,9 @@ Welcome to Onomatodict wiki!
 
 ## S
 
-- Sa / さっ (No sound)
-- Subaboo / スバブー (No sound)
-- Suu / すぅー (No sound)
+- [[Sa / さっ (No sound)|さっ---sa-(en)]]
+- [[Subaboo / スバブー (No sound)|スバブー---subaboo-(en)]]
+- [[Suu / すぅー (No sound)|すぅー---suu-(en)]]
 
 ## Z
 
