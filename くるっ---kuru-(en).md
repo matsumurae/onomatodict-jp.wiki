@@ -7,6 +7,7 @@
 
 - **Type:** Giyougo (擬容語)
 - **Category:** movement.
+- **Onomatopoeia:** SPIN.
 - **Equivalent:** turn around; turn quickly; full turn;light environment; round and lovely.
 
 **Usage**
