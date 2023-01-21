@@ -42,7 +42,3 @@ This is where the info was taken from.
 - [Massif](https://massif.la/)
 - [Sentence search](https://sentencesearch.neocities.org/)
 - [Weblio ejje](https://ejje.weblio.jp/sentence/)
-
-## Contributing to Onomatodict
-
-Read more on `CONTRIBUTING.md`.
