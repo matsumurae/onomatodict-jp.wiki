@@ -8,6 +8,7 @@
 
 - **Tipo:** Giongo (擬音語)
 - **Categoría:** Suspiro.
+- **Onomatopeya:** jadeo; haa; ha; suspiro; soplo; aliento.
 - **Equivalencia:** Suspiro.
 
 **Uso**
