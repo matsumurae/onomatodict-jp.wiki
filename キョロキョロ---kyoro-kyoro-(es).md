@@ -1,11 +1,10 @@
 ![kyoro-kyoro](https://pbs.twimg.com/media/E7k1EfWUYAEARmn.jpg)
 
-### Spanish
-
 > 1. Estar inquieto y mirar constantemente a su alrededor.
 
 - **Tipo:** Giyougo (擬容語)
 - **Categoría:** movimiento.
+- **Onomatopeya:** "mirada mirada".
 - **Equivalencia:** inquietamente; nerviosamente.
 
 **Uso**
