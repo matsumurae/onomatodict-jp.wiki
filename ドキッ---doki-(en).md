@@ -5,8 +5,6 @@
 - Dokin / どきん
 - Doki-Doki / ドキドキ
 
-### English
-
 > 1. Intense heart beating due to excitement, surprise, fear, anxiety or other emotional activity.
 > 2. Feeling shocked or startled.
 
