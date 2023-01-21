@@ -4,27 +4,28 @@ Welcome to Onomatodict wiki!
 
 ## D
 
-- Doo / ドオ (No sound)
-- Doki-Doki / ドキドキ
-- Doki / ドキッ (No sound)
-- Dokin / どきん (No sound)
+- [[Doki-Doki / ドキドキ|ドキドキ----doki-doki-(en)]]
+- [[Doki / ドキッ (No sound)|ドキッ---doki-(en)]]
+- [[Dokin / どきん (No sound)|どきん---dokin-(en)]]
+- [[Doo / ドオ (No sound)|ドオ---doo-(en)]]
 
 ## F
 
-- Fu / フッ (No sound)
+- [[Fu / フッ (No sound)|フッ---fuu-(en)]]
 
 ## G
 
-- Gyunyu / ギュニュッ
+- [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(en)]]
 
 ## H
 
-- Hiso-Hiso / ヒソヒソ
+- [[Hara-Hara / ハラハラ|ハラハラ---hara-hara-(en)]]
+- [[Hiso-Hiso / ヒソヒソ|ヒソヒソ---hiso-hiso-(en)]] 
 
 ## K
 
-- Koso-Koso / こそこそ
-- Kuru / くるっ (No sound)
+- [[Koso-Koso / こそこそ|こそこそ---koso-koso-(en)]]
+- [[Kuru / くるっ (No sound)|くるっ---kuru-(en)]]
 
 ## N
 
@@ -39,7 +40,9 @@ Welcome to Onomatodict wiki!
 
 ## P
 
-- Pikon / ピコーン (No sound)
+- [[Pikon / ピコーン (No sound)|ピコーン---pikon-(en)]]
+
+- 
 
 ## S
 
@@ -49,4 +52,4 @@ Welcome to Onomatodict wiki!
 
 ## Z
 
-- Zubon / ズボンッ
+- [[Zubon / ズボンッ|ズボンッ---zubon-(en)]]
