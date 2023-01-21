@@ -36,6 +36,7 @@
 
 - **こそこそ** [[English|こそこそ---koso-koso-(en)]] · [[Español|こそこそ---koso-koso-(es)]]
 - **くるっ** [[English|くるっ---kuru-(en)]] · [[Español|くるっ---kuru-(es)]]
+- **キョロキョロ** [[English|キョロキョロ---kyoro-kyoro-(en)]] · [[Español|キョロキョロ---kyoro-kyoro-(es)]]
 
 #### N
 
