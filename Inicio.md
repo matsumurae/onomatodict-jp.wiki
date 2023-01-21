@@ -1,1 +1,1 @@
-Bienvenidos!
+¡Bienvenidos a la wiki de Onomatodict!
