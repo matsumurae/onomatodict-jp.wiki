@@ -27,7 +27,7 @@ Vamos a decir que quieres ir a la `N`. Solo tienes que ir a la carpeta `/dict/` 
 - **Audio:** si hay un audio disponible para la palabra.
 - **Related:** onomatopeyas relacionadas.
 - **Significado:** Significado o significados reales de la palabra.
-- **Tipo:** Categorización (como se describe en [[clasificación de onomatopeyas|Clasificaci%C3%B3n-onomatopeyas]]).
+- **Tipo:** Categorización (como se describe en [[clasificación de onomatopeyas|Clasificación-onomatopeyas]]).
 - **Categoría:** Se utiliza para categorizar datos JSON. NO TIENE NINGUNA UTILIDAD.
 - **Onomatopeya:** Onomatopeya equivalente.
 - **Equivalencia:** Palabra equivalente. A veces no hay una equivalencia directa y es más como una palabra o una lista de palabras que lo describen.
