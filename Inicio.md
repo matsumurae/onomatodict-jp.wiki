@@ -26,6 +26,7 @@
 
 - [[Koso-Koso / こそこそ|こそこそ---koso-koso-(es)]]
 - [[Kuru / くるっ (Sin audio)|くるっ---kuru-(es)]]
+- [[キョロキョロ|キョロキョロ---kyoro-kyoro-(es)]]
 
 ## N
 
