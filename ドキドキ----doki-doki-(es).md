@@ -12,6 +12,7 @@
 
 - **Tipo:** Gijougo (擬情語)
 - **Categoría:** Sentimiento.
+- **Onomatopeya:** BA-DUMP BA-DUMP.
 - **Equivalente:** latido del corazón; excitado; nervioso; tener mariposas en el estomago.
 
 **Uso**
