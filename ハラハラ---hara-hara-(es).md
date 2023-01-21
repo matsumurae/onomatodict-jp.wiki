@@ -1,6 +1,6 @@
 ![hara-hara](https://3.bp.blogspot.com/-FrC2klXUAJ8/WoJrZNGIpPI/AAAAAAAABRw/b4S-SmED8zEZ9NUEivHgm9Foa9mpcIrOwCLcBGAs/s1600/hara.jpg)
 
-[Sound here](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=はらはら). [Video here](https://www.youtube.com/watch?v=Nk8hdJuvGUc).
+[Sonido aquí](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=はらはら). [Video aquí](https://www.youtube.com/watch?v=Nk8hdJuvGUc).
 
 > 1. Caída de pétalos, hojas, nieve...
 > 2. Sensación de ansiedad debido a una sensación de peligro. Ver una situación peligrosa y preocuparse de que algo malo o difícil pueda suceder.
