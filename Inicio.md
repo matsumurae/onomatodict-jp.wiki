@@ -4,7 +4,6 @@
 
 ## D
 
-- Doo / ドオ (Sin audio)
 - Doki-Doki / ドキドキ
 - Doki / ドキッ (Sin audio)
 - Dokin / どきん (Sin audio)
