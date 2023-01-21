@@ -7,7 +7,7 @@
 - **Tipo:** Gijougo (擬情語)
 - **Categoría:** Acción.
 - **Onomatopeya:** masticar masticar.
-- **Equivalente:** masticar (comida); murmurando; masticando las propias palabras; retorciéndose.
+- **Equivalente:** masticar (comida); murmurando; comerse tus propias palabras; retorciéndose.
 
 **Uso**
 ```
