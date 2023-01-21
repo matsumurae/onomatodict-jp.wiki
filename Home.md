@@ -29,20 +29,18 @@ Welcome to Onomatodict wiki!
 
 ## N
 
-- Nami-Nami / なみなみ
-- Nico-Nico / にこにこ
-- Nihee~ / にへー
-- Niya-Niya / にやにや
-- Nume-Nume / ヌメヌメ (No sound)
-- Nura-Nura / ぬらぬら
-- Nuru-Nuru / ヌルヌル
-- Nurutto / ぬるっと (No sound)
+- [[Nami-Nami / なみなみ|なみなみ---nami-nami-(en)]]
+- [[Nico-Nico / にこにこ|にこにこ---nico-nico-(en)]]
+- [[Nihee~ / にへー|にへー---nihee-(en)]]
+- [[Niya-Niya / にやにや|にやにや---niya-niya-(en)]]
+- [[Nume-Nume / ヌメヌメ (No sound)|ヌメヌメ---nume-nume-(en)]]
+- [[Nura-Nura / ぬらぬら|ぬらぬら---nura-nura-(en)]]
+- [[Nuru-Nuru / ヌルヌル|ヌルヌル---nuru-nuru-(en)]]
+- [[Nurutto / ぬるっと (No sound)|ぬるっと---nurutto-(en)]]
 
 ## P
 
 - [[Pikon / ピコーン (No sound)|ピコーン---pikon-(en)]]
-
-- 
 
 ## S
 
