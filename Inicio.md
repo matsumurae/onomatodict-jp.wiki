@@ -32,6 +32,10 @@
 - [[Kuru / くるっ (Sin audio)|くるっ---kuru-(es)]]
 - [[Kyoro-Kyoro / キョロキョロ|キョロキョロ---kyoro-kyoro-(es)]]
 
+## M
+
+- [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(es)]]
+
 ## N
 
 - [[Nami-Nami / なみなみ|なみなみ---nami-nami-(es)]]
