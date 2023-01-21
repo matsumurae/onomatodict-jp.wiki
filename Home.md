@@ -32,6 +32,10 @@ Welcome to Onomatodict wiki!
 - [[Kuru / くるっ (No sound)|くるっ---kuru-(en)]]
 - [[Kyoro-Kyoro / キョロキョロ|キョロキョロ---kyoro-kyoro-(en)]]
 
+## M
+
+- [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(en)]]
+
 ## N
 
 - [[Nami-Nami / なみなみ|なみなみ---nami-nami-(en)]]
