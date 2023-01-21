@@ -14,7 +14,7 @@ Having a visual explanation for words / grammar it's really really useful. At le
 
 ### What you'll find
 
-In [[this wiki page||Onomatopoeia-classification]] you'll get to know the different onomatopoeia classifications, meaning of each category and a visual example of it. I tried my best to explain each category in a simple and understandable way so everyone can get the real meaning.
+In [[this wiki page|Onomatopoeia-classification]] you'll get to know the different onomatopoeia classifications, meaning of each category and a visual example of it. I tried my best to explain each category in a simple and understandable way so everyone can get the real meaning.
 
 #### How to use the dictionary?
 
