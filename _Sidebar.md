@@ -46,7 +46,9 @@
 
 #### S
 
-
+- **さっ** [[English|さっ---sa-(en)]] · [[Español|さっ---sa-(es)]]
+- **スバブー** [[English|スバブー---subaboo-(en)]] · [[Español|スバブー---subaboo-(es)]]
+- **すぅー** [[English|すぅー---suu-(en)]] · [[Español|すぅー---suu-(es)]]
 
 #### Z
 
