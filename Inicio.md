@@ -29,14 +29,14 @@
 
 ## N
 
-- Nami-Nami / なみなみ
-- Nico-Nico / にこにこ
-- Nihee~ / にへー
-- Niya-Niya / にやにや
-- Nume-Nume / ヌメヌメ (Sin audio)
-- Nura-Nura / ぬらぬら
-- Nuru-Nuru / ヌルヌル
-- Nurutto / ぬるっと (Sin audio)
+- [[Nami-Nami / なみなみ|なみなみ---nami-nami-(es)]]
+- [[Nico-Nico / にこにこ|にこにこ---nico-nico-(es)]]
+- [[Nihee~ / にへー|にへー---nihee-(es)]]
+- [[Niya-Niya / にやにや|にやにや---niya-niya-(es)]]
+- [[Nume-Nume / ヌメヌメ (Sin audio)|ヌメヌメ---nume-nume-(es)]]
+- [[Nura-Nura / ぬらぬら|ぬらぬら---nura-nura-(es)]]
+- [[Nuru-Nuru / ヌルヌル|ヌルヌル---nuru-nuru-(es)]]
+- [[Nurutto / ぬるっと (Sin audio)|ぬるっと---nurutto-(es)]]
 
 ## P
 
