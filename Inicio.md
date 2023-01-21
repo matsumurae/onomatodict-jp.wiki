@@ -4,7 +4,7 @@
 
 ## B
 
-- [[びくっ / Biku|びくっ---biku-(es)]]
+- [[びくっ / Biku (Sin audio)|びくっ---biku-(es)]]
 
 ## D
 
