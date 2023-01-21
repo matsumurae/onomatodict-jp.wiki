@@ -4,26 +4,28 @@
 
 ## D
 
-- Doki-Doki / ドキドキ
-- Doki / ドキッ (Sin audio)
-- Dokin / どきん (Sin audio)
+- [[Doki-Doki / ドキドキ|ドキドキ----doki-doki-(es)]]
+- [[Doki / ドキッ (Sin audio)|キッ---doki-(es)]]
+- [[Dokin / どきん (Sin audio)|どきん---dokin-(es)]]
+- [[Doo / ドオ (Sin audio)|ドオ---doo-(es)]]
 
 ## F
 
-- Fu / フッ (Sin audio)
+- [[Fu / フッ (Sin audio)|フッ---fuu-(es)]]
 
 ## G
 
-- Gyunyu / ギュニュッ
+- [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(es)]]
 
 ## H
 
-- Hiso-Hiso / ヒソヒソ
+- [[Hara-Hara / ハラハラ|ハラハラ---hara-hara-(es)]]
+- [[Hiso-Hiso / ヒソヒソ|ヒソヒソ---hiso-hiso-(es)]]
 
 ## K
 
-- Koso-Koso / こそこそ
-- Kuru / くるっ (Sin audio)
+- [[Koso-Koso / こそこそ|こそこそ---koso-koso-(es)]]
+- [[Kuru / くるっ (Sin audio)|くるっ---kuru-(es)]]
 
 ## N
 
@@ -38,7 +40,7 @@
 
 ## P
 
-- Pikon / ピコーン (Sin audio)
+- [[Pikon / ピコーン (Sin audio)|ピコーン---pikon-(es)]]
 
 ## S
 
@@ -48,4 +50,4 @@
 
 ## Z
 
-- Zubon / ズボンッ
+- [[Zubon / ズボンッ|ズボンッ---zubon-(es)]]
