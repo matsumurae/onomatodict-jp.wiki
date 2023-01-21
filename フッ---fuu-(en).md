@@ -8,6 +8,7 @@
 
 - **Type:** Giongo (擬音語)
 - **Category:** Sigh.
+- **Onomatopoeia:** pant; haa; ha; sigh; blow; breath.
 - **Equivalent:** Sigh.
 
 **Usage**
