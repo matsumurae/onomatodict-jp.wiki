@@ -2,6 +2,10 @@ Welcome to Onomatodict wiki!
 
 # Available words
 
+## B
+
+- [[びくっ / Biku|びくっ---biku-(en)]]
+
 ## D
 
 - [[Doki-Doki / ドキドキ|ドキドキ----doki-doki-(en)]]
