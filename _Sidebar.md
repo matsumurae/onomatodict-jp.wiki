@@ -29,4 +29,4 @@
 #### H
 
 - **ハラハラ** [[English|ハラハラ---hara-hara-(en)]] · [[Español|ハラハラ---hara-hara-(es)]]
-- **ヒソヒソ** [[English|ギュニュッ---gyunyu-(en)]] · [[Español|ギュニュッ---gyunyu-(es)]]
+- **ヒソヒソ** [[English|ヒソヒソ---hiso-hiso-(en)]] · [[Español|ヒソヒソ---hiso-hiso-(es)]]
