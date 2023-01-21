@@ -30,3 +30,8 @@
 
 - **ハラハラ** [[English|ハラハラ---hara-hara-(en)]] · [[Español|ハラハラ---hara-hara-(es)]]
 - **ヒソヒソ** [[English|ヒソヒソ---hiso-hiso-(en)]] · [[Español|ヒソヒソ---hiso-hiso-(es)]]
+
+#### K
+
+- **こそこそ** [[English|こそこそ---koso-koso-(en)]] · [[Español|こそこそ---koso-koso-(es)]]
+- **くるっ** [[English|くるっ---kuru-(en)]] · [[Español|くるっ---kuru-(es)]]
