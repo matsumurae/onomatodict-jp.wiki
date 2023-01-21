@@ -12,6 +12,10 @@
 
 ### Dictionary
 
+#### B
+
+- **びくっ** [[English|びくっ---biku-(en)]] · [[Español|びくっ---biku-(es)]]
+
 #### D
 
 - **ドキドキ** [[English|ドキドキ----doki-doki-(en)]] · [[Español|ドキドキ----doki-doki-(es)]]
