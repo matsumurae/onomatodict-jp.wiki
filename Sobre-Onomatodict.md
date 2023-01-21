@@ -14,13 +14,11 @@ Una explicación visual de las palabras y la gramática es realmente útil. Al m
 
 ### Qué encontrarás aquí
 
-En `ONOMATO-CLASS-ES.md` encontrarás las diferentes clasificaciones de onomatopeyas que existen, con su significado y un ejemplo visual de cada uno. He intentado explicar lo mejor posible cada categoría de una forma sencilla y que sea fácil de entender para que todo el mundo pueda entender realmente lo que significa.
+En [[esta página de la wiki|Clasificación-onomatopeyas]] encontrarás las diferentes clasificaciones de onomatopeyas que existen, con su significado y un ejemplo visual de cada uno. He intentado explicar lo mejor posible cada categoría de una forma sencilla y que sea fácil de entender para que todo el mundo pueda entender realmente lo que significa.
 
-Sobre el dicionario, lo encontrarás en la carpeta `/dict/`. Ahí, encontrarás un `README.MD` con todas las onomatopeyas disponibles hasta el momento, ordenadas por orden alfabético.
+#### ¿Cómo usar el diccionario?
 
-#### ¿Cómo usar el diccionario?
-
-Vamos a decir que quieres ir a la `N`. Solo tienes que ir a la carpeta `/dict/` y elegir la letra `N` una vez dentro. Allí, encontrarás ordenado de nuevo cada palabra disponible alfabéticamente. Por cada palabra, encontrarás los siguientes datos:
+Vamos a decir que quieres ir a la `N` y escoges `nico-nico`. Por cada palabra, encontrarás los siguientes datos:
 
 - **Imagen descriptiva:** Intento sacarlas de mangas pero a veces no es fácil…
 - **Video:** si hay alguna explicación en YT.
