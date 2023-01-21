@@ -10,6 +10,7 @@
 
 - **Tipo:** Gijougo (擬情語)
 - **Categoría:** Sentimiento.
+- **Onomatopeya:** BA-DUMP.
 - **Equivalente:** latido; saltar (de susto).
 
 **Uso**
