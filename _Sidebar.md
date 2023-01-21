@@ -15,5 +15,5 @@
 
 - [[English ドキドキ|ドキドキ----doki-doki-(en)]] · [[Español ドキドキ|ドキドキ----doki-doki-(es)]]
 - [[English ドキッ|ドキッ---doki-(en)]] · [[Español ドキッ|ドキッ---doki-(es)]]
-- [[English どきん|ドキッ---doki-(en)]] · [[Español どきん|ドキッ---doki-(es)]]
-- [[English ドオ|ドキッ---doki-(en)]] · [[Español ドオ|ドキッ---doki-(es)]]
+- [[English どきん|どきん---dokin-(en)]] · [[Español どきん|どきん---dokin-(es)]]
+- [[English ドオ|ドオ---doo-(en)]] · [[Español ドオ|ドオ---doo-(es)]]
