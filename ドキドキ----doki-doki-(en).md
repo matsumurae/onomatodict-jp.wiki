@@ -12,7 +12,7 @@
 
 - **Type:** Gijougo (擬情語)
 - **Category:** Feeling.
-- **Onomatopeya:** BA-DUMP BA-DUMP.
+- **Onomatopoeia:** BA-DUMP BA-DUMP.
 - **Equivalent:** heartbeat; excited; nervous; have butterflies in stomach.
 
 **Usage**
