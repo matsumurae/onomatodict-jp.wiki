@@ -28,5 +28,5 @@
 
 #### H
 
-- **ハラハラ** [[English|ギュニュッ---gyunyu-(en)]] · [[Español|ギュニュッ---gyunyu-(es)]]
+- **ハラハラ** [[English|ハラハラ---hara-hara-(en)]] · [[Español|ハラハラ---hara-hara-(es)]]
 - **ヒソヒソ** [[English|ギュニュッ---gyunyu-(en)]] · [[Español|ギュニュッ---gyunyu-(es)]]
