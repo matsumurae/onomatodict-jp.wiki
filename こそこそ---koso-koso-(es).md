@@ -1,7 +1,7 @@
 ![koso-koso](https://pbs.twimg.com/media/Cj2Fz4VWkAAlya3.jpg)
 ![koso-koso](https://pbs.twimg.com/media/DWH8uTlUQAA-S4B.jpg)
 
-Listen the audio [here](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=こそこそ)
+Escucha el audio [aquí](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=こそこそ)
 
 **Relacionado**
 - Hiso-Hiso / ヒソヒソ
