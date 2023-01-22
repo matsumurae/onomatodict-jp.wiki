@@ -1,4 +1,4 @@
-![biku](https://i.pinimg.com/564x/39/dc/24/39dc2441d5f87938431e368bac07408d.jpg)
+![biku](https://i.pinimg.com/564x/3d/75/14/3d75140b8d4805b287061f230378b3a7.jpg)
 
 > 1. Fire effect.
 > 2. Chirping of insects.
