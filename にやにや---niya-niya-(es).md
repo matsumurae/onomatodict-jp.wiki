@@ -3,10 +3,6 @@
 Video [aquí](https://www.youtube.com/watch?v=Za430fjW2mE)
 Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ニヤニヤ)
 
-**Relacionado**
-- Nihee / にへー
-- Nico-Nico / にこにこ
-
 > Sonrisa siniestra.
 
 - **Tipo:** Gitaigo (擬態語)
@@ -30,3 +26,8 @@ No puedo dejar de sonreír solo de pensar en la persona que amo.
 宝くじが当選することを考えるとニヤニヤしてしまう
 Ella **sonríe** cuando piensa en ganar la lotería.
 ```
+
+**Relacionado**
+
+- Nihee / にへー
+- Nico-Nico / にこにこ
