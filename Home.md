@@ -35,6 +35,7 @@ Welcome to Onomatodict wiki!
 ## M
 
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(en)]]
+- [[Munya-Munya / むにゃむにゃ|むにゃむにゃ---munya-munya-(en)]]
 
 ## N
 
