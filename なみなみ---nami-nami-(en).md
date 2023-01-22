@@ -2,9 +2,6 @@
 
 Sound [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=なみなみ)
 
-**Related**
-- Tappiri / タッピリ
-
 > 1. The act of filling a container with liquid to the point of overflowing.
 > 2. Ordinary (for 並々).
 > 3. Extraordinary or unusual, used with ~ならぬ or ~ならない (for 並々).
@@ -33,3 +30,7 @@ Wine poured to the brim.
 彼はなみなみならぬ苦労を経て社長になったんだ
 He went through uncommon troubles before he became president.
 ```
+
+**Related**
+
+- Tappiri / タッピリ
