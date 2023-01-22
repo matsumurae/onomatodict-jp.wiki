@@ -1,12 +1,12 @@
 ![mogu-mogu](https://pbs.twimg.com/media/E7k1EfWUYAEARmn.jpg)
 ![mogu-mogu](https://media.giphy.com/media/qLw4x1K59L0iI/giphy.gif)
 
+> 1. Chewing without fully opening the mouth.
+> 2. Mumbling without mouth open full.
+
 **Related**
 
 - Munya-Munya / むにゃむにゃ
-
-> 1. Chewing without fully opening the mouth.
-> 2. Mumbling without mouth open full.
 
 - **Type:** Gijougo (擬情語)
 - **Category:** Action.
