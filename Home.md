@@ -26,6 +26,10 @@ Welcome to Onomatodict wiki!
 - [[Hara-Hara / ハラハラ|ハラハラ---hara-hara-(en)]]
 - [[Hiso-Hiso / ヒソヒソ|ヒソヒソ---hiso-hiso-(en)]] 
 
+## J
+
+- [[Ji / ジッ|ジッ---ji-(en)]]
+
 ## K
 
 - [[Koso-Koso / こそこそ|こそこそ---koso-koso-(en)]]
