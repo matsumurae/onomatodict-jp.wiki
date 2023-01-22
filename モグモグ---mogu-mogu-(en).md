@@ -4,10 +4,6 @@
 > 1. Chewing without fully opening the mouth.
 > 2. Mumbling without mouth open full.
 
-**Related**
-
-- Munya-Munya / むにゃむにゃ
-
 - **Type:** Gijougo (擬情語)
 - **Category:** Action.
 - **Onomatopoeia:** munch munch.
@@ -39,3 +35,7 @@ I can't hear you if you're mumbling, so speak up.
 ほっぺを膨らましてもぐもぐしているのが可愛くてたまらない。
 It's so cute to see their cheeks puffed out and squirming.
 ```
+
+**Related**
+
+- Munya-Munya / むにゃむにゃ
