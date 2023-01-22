@@ -4,10 +4,6 @@
 Video [here](https://www.youtube.com/watch?v=Za430fjW2mE)
 Sound [here](https://www.youtube.com/watch?v=Za430fjW2mEhttps://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ニコニコ)
 
-**Related**
-- Nihee / にへー
-- Niya-Niya / にやにや
-
 > Happy, bright smile on a face
 
 - **Type:** Gitaigo (擬態語)
