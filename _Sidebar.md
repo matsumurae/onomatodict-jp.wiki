@@ -12,7 +12,7 @@
 
 ### Dictionary
 
-#### B
+#### B
 
 - **びくっ** [[English|びくっ---biku-(en)]] · [[Español|びくっ---biku-(es)]]
 
@@ -42,7 +42,7 @@
 - **くるっ** [[English|くるっ---kuru-(en)]] · [[Español|くるっ---kuru-(es)]]
 - **キョロキョロ** [[English|キョロキョロ---kyoro-kyoro-(en)]] · [[Español|キョロキョロ---kyoro-kyoro-(es)]]
 
-#### M
+#### M
 
 - **モグモグ** [[English|モグモグ---mogu-mogu-(en)]] · [[Español|モグモグ---mogu-mogu-(es)]]
 
