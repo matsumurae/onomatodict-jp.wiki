@@ -27,3 +27,8 @@ She has a lovely smile.
 朝から機嫌がよくにこにこしている子ども
 Children who have been in a good mood since morning
 ```
+
+**Related**
+
+- Nihee / にへー
+- Niya-Niya / にやにや
