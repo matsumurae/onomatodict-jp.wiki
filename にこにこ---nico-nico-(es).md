@@ -4,10 +4,6 @@
 Video [aquí](https://www.youtube.com/watch?v=Za430fjW2mE)
 Audio [aquí](https://www.youtube.com/watch?v=Za430fjW2mEhttps://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ニコニコ)
 
-**Related**
-- Nihee / にへー
-- Niya-Niya / にやにや
-
 > Sonrisa feliz y brillante en la cara.
 
 - **Tipo:** Gitaigo (擬態語)
@@ -31,3 +27,8 @@ Tiene una hermosa sonrisa.
 朝から機嫌がよくにこにこしている子ども
 Los niños han estado de buen humor desde por la mañana.
 ```
+
+**Related**
+
+- Nihee / にへー
+- Niya-Niya / にやにや
