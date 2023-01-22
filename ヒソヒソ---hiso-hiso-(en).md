@@ -2,9 +2,6 @@
 
 Listen the audio [here](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ヒソヒソ)
 
-**Related**
-- Koso-Koso / こそこそ
-
 > 1. Whispering. Speak in a low voice so that others cannot hear them. (It doesn't mean they are talking behind the backs of those in the immediate vicinity)
 > 2. Doing something secretly so that others don't notice.
 
@@ -29,3 +26,7 @@ Those two are always gossiping in whisper.
 友人は新しいビジネスの準備を、ヒソヒソと進めている
 My friend is quietly preparing (to leave) for a new business venture.
 ```
+
+**Related**
+
+- Koso-Koso / こそこそ
