@@ -1,8 +1,5 @@
 ![Fuu](https://i.pinimg.com/564x/3d/75/14/3d75140b8d4805b287061f230378b3a7.jpg)
 
-**Relacionado**
-- Suu / すぅー
-
 > 1. Suspiro.
 > 2. Sonido al exhalar (fumando).
 
@@ -42,3 +39,7 @@ Hah, your 'forbidden magics' aren't going to work with me!
 ふぅ、と大きく息を吐き出した
 Uf, exhaló con fuerza.
 ```
+
+**Relacionado**
+
+- Suu / すぅー
