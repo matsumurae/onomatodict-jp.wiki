@@ -2,11 +2,6 @@
 
 Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ぬらぬら)
 
-**Relacionado**
-- Nuru-Nuru / ヌルヌル
-- Nume-Nume / ヌメヌメ
-- Nurutto / ぬるっと
-
 > 1. Superficie cubierta con mucosidad o aceite que es resbaladiza cuando se toca o se agarra.
 > 2. Ser vivo que avanza a cámara lenta.
 
@@ -40,3 +35,9 @@ El pan resbaladizo y empapado en aceite se lleva a la boca.
 ぬらぬらと光る溶けた肌
 La piel está brillante y fundida.
 ```
+
+**Relacionado**
+
+- Nuru-Nuru / ヌルヌル
+- Nume-Nume / ヌメヌメ
+- Nurutto / ぬるっと
