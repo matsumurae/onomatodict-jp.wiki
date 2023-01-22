@@ -3,11 +3,6 @@
 Video [here](https://www.youtube.com/watch?v=IW3GwdgGv5g)
 Sound [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ぬるぬる)
 
-**Related**
-- Nura-Nura / ぬらぬら
-- Nume-Nume / ヌメヌメ
-- Nurutto / ぬるっと
-
 > 1. Appearance of an object's surface becoming slippery due to mucus, etc.
 > 2. Something that works smooth (screen, internet…).
 
@@ -41,3 +36,9 @@ This is being slippery again too.
 ゲーミングPCはゲーム画面がぬるぬる動く
 Gaming PC move game screens smoothly.
 ```
+
+**Related**
+
+- Nura-Nura / ぬらぬら
+- Nume-Nume / ヌメヌメ
+- Nurutto / ぬるっと
