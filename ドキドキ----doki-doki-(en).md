@@ -3,10 +3,6 @@
 
 [Video here](https://www.youtube.com/watch?v=qXoqOvJ9pBE&t=282). [Sound here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ドキドキ).
 
-**Related**
-- Dokin / どきん
-- Doki / ドキッ
-
 > 1. Fast heart beating. Could be due to exercise, fear, anxiety, surprise…
 > 2. Feeling when you see or are near the person you like.
 
@@ -38,3 +34,8 @@ Tomorrow is the day of the acceptance announcement. I'm so nervous.
 彼と話すと、いつも胸がドキドキする
 Whenever I talk to him, my heart always beats fast.
 ```
+
+**Related**
+
+- Dokin / どきん
+- Doki / ドキッ
