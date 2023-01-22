@@ -2,9 +2,6 @@
 
 Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=なみなみ)
 
-**Relacionado**
-- Tappiri / タッピリ
-
 > 1. El acto de llenar un recipiente con líquido hasta el punto de rebosar.
 > 2. Ordinario (para 並々).
 > 3. Extraordinaria o inusual, utilizado con ~ならぬ o ~ならない (para 並々).
@@ -33,3 +30,7 @@ Vino vertido hasta el borde.
 彼はなみなみならぬ苦労を経て社長になったんだ
 Pasó por problemas poco comunes antes de convertirse en presidente.
 ```
+
+**Relacionado**
+
+- Tappiri / タッピリ
