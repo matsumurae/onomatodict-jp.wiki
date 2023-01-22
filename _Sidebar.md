@@ -45,6 +45,7 @@
 #### M
 
 - **モグモグ** [[English|モグモグ---mogu-mogu-(en)]] · [[Español|モグモグ---mogu-mogu-(es)]]
+- **むにゃむにゃ** [[English|むにゃむにゃ---munya-munya-(en)]] · [[Español|むにゃむにゃ---munya-munya-(es)]]
 
 #### N
 
