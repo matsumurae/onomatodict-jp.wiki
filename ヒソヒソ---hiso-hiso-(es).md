@@ -2,9 +2,6 @@
 
 Escucha el audio [aquí](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ヒソヒソ)
 
-**Relacionado**
-- Koso-Koso / こそこそ
-
 > 1. Susurrar. Hablar en voz baja para que los demás no puedan escucharlos. (No significa que estén hablando a espaldas de los que están cerca)
 > 2. Hacer algo en secreto para que los demás no se den cuenta.
 
@@ -29,3 +26,7 @@ Esos dos siempre están chismorreando en susurros.
 友人は新しいビジネスの準備を、**ヒソヒソ**と進めている
 Mi amigo se está preparando en **secreto** (para marcharse) para una nueva empresa
 ```
+
+**Relacionado**
+
+- Koso-Koso / こそこそ
