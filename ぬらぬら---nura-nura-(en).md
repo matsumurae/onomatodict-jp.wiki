@@ -2,11 +2,6 @@
 
 Sound [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ぬらぬら)
 
-**Related**
-- Nuru-Nuru / ヌルヌル
-- Nume-Nume / ヌメヌメ
-- Nurutto / ぬるっと
-
 > 1. Surface covered with mucus or oil that is slippery when touched or grasped.
 > 2. Living thing moving forward in a slow motion.
 
@@ -40,3 +35,9 @@ The slippery, oil-soaked bread is brought to the mouth.
 ぬらぬらと光る溶けた肌
 The skin is glistening and molten.
 ```
+
+**Related**
+
+- Nuru-Nuru / ヌルヌル
+- Nume-Nume / ヌメヌメ
+- Nurutto / ぬるっと
