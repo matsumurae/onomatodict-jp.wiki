@@ -3,11 +3,6 @@
 Video [aquí](https://www.youtube.com/watch?v=IW3GwdgGv5g)
 Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ぬるぬる)
 
-**Relacionado**
-- Nura-Nura / ぬらぬら
-- Nume-Nume / ヌメヌメ
-- Nurutto / ぬるっと
-
 > 1. La superficie de un objeto se vuelve resbaladiza debido a la mucosidad, etc.
 > 2. Algo que funciona sin problemas (pantalla, Internet...).
 
@@ -42,3 +37,9 @@ Esto también es resbaladizo otra vez.
 ゲーミングPCはゲーム画面がぬるぬる動く
 El pc gaming mueve las pantallas de los juegos suavemente.
 ```
+
+**Relacionado**
+
+- Nura-Nura / ぬらぬら
+- Nume-Nume / ヌメヌメ
+- Nurutto / ぬるっと
