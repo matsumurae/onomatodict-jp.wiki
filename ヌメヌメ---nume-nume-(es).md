@@ -1,10 +1,5 @@
 ![nume-nume](https://i-ogp.pximg.net/c/540x540_70/img-master/img/2014/01/04/20/22/53/40754348_p0_square1200.jpg)
 
-**Relacionado**
-- Nuru-Nuru / ヌルヌル
-- Nura-Nura / ぬらぬら
-- Nurutto / ぬるっと
-
 > 1. Apariencia de la superficie de un objeto es suave, húmeda y brillante.
 > 2. Ser suave y liso al tacto.
 
@@ -41,3 +36,9 @@ Sus labios estaban **húmedos** y relucientes.
 それヌメヌメだなって！
 ¡Pensé que era suave!
 ```
+
+**Relacionado**
+
+- Nuru-Nuru / ヌルヌル
+- Nura-Nura / ぬらぬら
+- Nurutto / ぬるっと
