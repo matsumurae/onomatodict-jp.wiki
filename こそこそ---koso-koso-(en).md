@@ -3,9 +3,6 @@
 
 Listen the audio [here](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=こそこそ)
 
-**Related**
-- Hiso-Hiso / ヒソヒソ
-
 > 1. To act in an inconspicuous manner. Doing things in a hidden way, out of sight of others.
 > 2. Move stealthily.
 > 3. Rubbing of light objects against each other, or the sound of such rubbing.
@@ -38,3 +35,7 @@ He is late and sneaks into the classroom.
 こそこそと落ち葉が触れ合う音がする
 I hear the sound of fallen leaves touching each other.
 ```
+
+**Related**
+
+- Hiso-Hiso / ヒソヒソ
