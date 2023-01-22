@@ -1,10 +1,6 @@
 ![mogu-mogu](https://pbs.twimg.com/media/E7k1EfWUYAEARmn.jpg)
 ![mogu-mogu](https://media.giphy.com/media/qLw4x1K59L0iI/giphy.gif)
 
-**Relacionado**
-
-- Munya-Munya / むにゃむにゃ
-
 > 1. Masticar sin abrir completamente la boca.
 > 2. Murmurar sin tener la boca abierta completamente.
 
@@ -39,3 +35,7 @@ No puedo oírte si estás murmurando, así que habla.
 ほっぺを膨らましてもぐもぐしているのが可愛くてたまらない。
 Es tan mono ver sus mejillas hinchadas y retorciéndose.
 ```
+
+**Relacionado**
+
+- Munya-Munya / むにゃむにゃ
