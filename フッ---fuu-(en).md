@@ -1,8 +1,5 @@
 ![Fuu](https://i.pinimg.com/564x/3d/75/14/3d75140b8d4805b287061f230378b3a7.jpg)
 
-**Related**
-- Suu / すぅー
-
 > 1. Sigh.
 > 2. Exhale sound (smoking).
 
@@ -42,3 +39,7 @@ Hah, your 'forbidden magics' aren't going to work with me!
 ふぅ、と大きく息を吐き出した
 Phew, he exhaled loudly.
 ```
+
+**Related**
+
+- Suu / すぅー
