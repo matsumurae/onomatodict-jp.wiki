@@ -3,10 +3,6 @@
 Video [here](https://www.youtube.com/watch?v=Za430fjW2mE)
 Sound [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?&kana=ニヤニヤ)
 
-**Related**
-- Nihee / にへー
-- Nico-Nico / にこにこ
-
 > Grin, broad smile.
 
 - **Type:** Gitaigo (擬態語)
@@ -30,3 +26,8 @@ I can't stop grinning just thinking about the person I love.
 宝くじが当選することを考えるとニヤニヤしてしまう
 She grins when she thinks about winning the lottery.
 ```
+
+**Related**
+
+- Nihee / にへー
+- Nico-Nico / にこにこ
