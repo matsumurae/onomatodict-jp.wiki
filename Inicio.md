@@ -26,6 +26,10 @@
 - [[Hara-Hara / ハラハラ|ハラハラ---hara-hara-(es)]]
 - [[Hiso-Hiso / ヒソヒソ|ヒソヒソ---hiso-hiso-(es)]]
 
+## J
+
+- [[Ji / ジッ|ジッ---ji-(es)]]
+
 ## K
 
 - [[Koso-Koso / こそこそ|こそこそ---koso-koso-(es)]]
