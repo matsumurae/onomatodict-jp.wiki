@@ -12,7 +12,7 @@
 **Uso**
 ```
 〜食べる
-~ masricar (la comida propia).
+~ masticar (la comida propia).
 
 生〜（と）草を食う
 ~ la vaca mastica (la) hierba.
