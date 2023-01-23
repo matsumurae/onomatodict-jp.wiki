@@ -9,6 +9,7 @@ Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php
 - **Tipo:** Gitaigo (擬態語)
 - **Categoría:** Líquido.
 - **Equivalencia:** Se me encendió una bombilla en la cabeza.
+- **Fuente:** https://goiryoku.com/onomatopoeia/naminami/
 
 **Usage**
 ```
