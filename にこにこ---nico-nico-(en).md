@@ -9,6 +9,7 @@ Sound [here](https://www.youtube.com/watch?v=Za430fjW2mEhttps://assets.languagep
 - **Type:** Gitaigo (擬態語)
 - **Category:** Mood.
 - **Equivalent:** Smile from ear to ear.
+- **Source:** https://goiryoku.com/onomatopoeia/niko/
 
 **Usage**
 ```
