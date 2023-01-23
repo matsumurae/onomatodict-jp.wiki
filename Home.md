@@ -38,6 +38,7 @@ Welcome to Onomatodict wiki!
 
 ## M
 
+- [[Mochi-Mochi / もちもち|もちもち---mochi-mochi-(en)]]
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(en)]]
 - [[Munya-Munya / むにゃむにゃ|むにゃむにゃ---munya-munya-(en)]]
 
