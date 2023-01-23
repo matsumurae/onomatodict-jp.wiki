@@ -8,6 +8,7 @@ Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php
 - **Tipo:** Gitaigo (擬態語)
 - **Categoría:** Estado.
 - **Equivalencia:** Sin equivalente.
+- **Fuente:** https://goiryoku.com/onomatopoeia/niya/
 
 **Uso**
 ```
