@@ -7,6 +7,7 @@
 - **Tipo:** Gitaigo (擬態語)
 - **Categoría:** Líquido.
 - **Equivalencia:** Se me encendió una bombilla en la cabeza.
+- **Fuente:** https://goiryoku.com/onomatopoeia/nurultu/
 
 **Ejemplos**
 ```
