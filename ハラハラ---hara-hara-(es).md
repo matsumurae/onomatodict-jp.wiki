@@ -8,6 +8,9 @@
 - **Tipo:** Gijougo (擬情語)
 - **Categoría:** Sentimiento.
 - **Equivalencia:** agitado; nervioso.
+- **Fuente:** 
+  - https://nihongokyoshi-net.com/2021/04/21/onomatopoeiaa-harahara/
+  - https://nihon5-bunka.net/onomatopoeia-harahara/
 
 **Uso**
 ```
