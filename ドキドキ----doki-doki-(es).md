@@ -11,8 +11,8 @@
 - **Onomatopeya:** BA-DUMP BA-DUMP.
 - **Equivalente:** latido del corazón; excitado; nervioso; tener mariposas en el estomago.
 - **Fuente:**
-  - 1. https://goiryoku.com/onomatopoeia/dokidoki/
-  - 2. https://nihongokyoshi-net.com/2020/10/15/onomatopoeia-dokidoki/
+  - https://goiryoku.com/onomatopoeia/dokidoki/
+  - https://nihongokyoshi-net.com/2020/10/15/onomatopoeia-dokidoki/
 
 **Uso**
 ```
