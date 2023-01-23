@@ -6,6 +6,7 @@
 - **Category:** movement.
 - **Onomatopoeia:** "glance glance".
 - **Equivalent:** restlessly; nervously.
+- **Source:** https://goiryoku.com/onomatopoeia/kyorokyoro/
 
 **Usage**
 ```
