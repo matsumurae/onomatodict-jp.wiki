@@ -9,6 +9,9 @@
 - **Category:** movement.
 - **Onomatopoeia:** SPIN.
 - **Equivalent:** turn around; turn quickly; full turn;light environment; round and lovely.
+- **Source:** 
+  - http://sura-sura.com/archives/1759.html
+  - https://ncode.syosetu.com/n4940de/36/
 
 **Usage**
 ```
