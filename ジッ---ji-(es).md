@@ -10,6 +10,9 @@
 - **Categoría:** Fuego.
 - **Onomatopeya:** fuego; alarma; mirar fijamente; quedarse quieto.
 - **Equivalente:** luz; fuego; mirar fijamente.
+- **Fuente:**
+  - http://sura-sura.com/archives/2432.html
+  - https://goiryoku.com/onomatopoeia/ziltu/
 
 **Ejemplos**
 ```
