@@ -8,3 +8,4 @@ Escucha el audio [aquí](https://assets.languagepod101.com/dictionary/japanese/a
 - **Tipo:** Giyougo (擬容語)
 - **Categoría:** Ropa.
 - **Equivalencia:** Sin equivalente exacto.
+- **Fuente:** https://alu.jp/article/AJphA19vXxoI4183uULB
