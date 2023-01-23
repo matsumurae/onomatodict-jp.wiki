@@ -5,6 +5,7 @@
 - **Tipo:** Gitaigo (擬態語)
 - **Categoría:** Estado.
 - **Equivalencia:** Sin equivalencia.
+- **Fuente:** https://news.livedoor.com/article/detail/19689989/
 
 **Ejemplos**
 ```
