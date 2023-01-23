@@ -6,6 +6,7 @@
 - **Categoría:** movimiento.
 - **Onomatopeya:** "mirada mirada".
 - **Equivalencia:** inquietamente; nerviosamente.
+- **Fuente:** https://goiryoku.com/onomatopoeia/kyorokyoro/
 
 **Uso**
 ```
