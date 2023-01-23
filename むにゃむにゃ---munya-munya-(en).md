@@ -6,6 +6,7 @@
 - **Category:** Action.
 - **Onomatopoeia:** ble numble (asleep).
 - **Equivalence:** mumbling; murmuring.
+- **Source:** https://goiryoku.com/onomatopoeia/munyamunya/
 
 **Usage**
 ```
