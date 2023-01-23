@@ -48,7 +48,7 @@
 
 #### M
 
-- **もちもち** [[English|もちもち---mochi-mochi-(es)]] · [[Español|もちもち---mochi-mochi-(es)]]
+- **もちもち** [[English|もちもち---mochi-mochi-(en)]] · [[Español|もちもち---mochi-mochi-(es)]]
 - **モグモグ** [[English|モグモグ---mogu-mogu-(en)]] · [[Español|モグモグ---mogu-mogu-(es)]]
 - **むにゃむにゃ** [[English|むにゃむにゃ---munya-munya-(en)]] · [[Español|むにゃむにゃ---munya-munya-(es)]]
 
