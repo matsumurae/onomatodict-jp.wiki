@@ -5,3 +5,4 @@
 - **Type:** Giseigo (擬声語)
 - **Category:** Drink.
 - **Equivalent:** Spoosh.
+- **Source:** https://alu.jp/article/AJphA19vXxoI4183uULB
