@@ -40,6 +40,7 @@ Welcome to Onomatodict wiki!
 
 - [[Mochi-Mochi / もちもち|もちもち---mochi-mochi-(en)]]
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(en)]]
+- [[Mote-Mote / モテモテ|モテモテ---mote-mote-(en)]]
 - [[Munya-Munya / むにゃむにゃ|むにゃむにゃ---munya-munya-(en)]]
 
 ## N
