@@ -5,6 +5,7 @@
 - **Type:** Gitaigo (擬態語)
 - **Category:** Status.
 - **Equivalent:** No equivalent.
+- **Source:** https://news.livedoor.com/article/detail/19689989/
 
 **Examples**
 ```
