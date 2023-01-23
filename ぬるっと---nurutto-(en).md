@@ -7,6 +7,7 @@
 - **Type:** Gitaigo (擬態語)
 - **Category:** Liquid.
 - **Equivalent:** Light bulb went on in my head or "ding-ding".
+- **Source:** https://goiryoku.com/onomatopoeia/nurultu/
 
 **Examples**
 ```
