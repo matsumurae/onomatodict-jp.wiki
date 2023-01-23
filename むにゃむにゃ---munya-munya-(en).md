@@ -4,7 +4,7 @@
 
 - **Type:** Giyougo (擬容語).
 - **Category:** Action.
-- **Onomatopoeia:** ble numble (asleep).
+- **Onomatopoeia:** numble numble (asleep).
 - **Equivalence:** mumbling; murmuring.
 - **Source:** https://goiryoku.com/onomatopoeia/munyamunya/
 
