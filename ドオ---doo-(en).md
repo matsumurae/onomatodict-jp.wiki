@@ -6,3 +6,4 @@
 - **Type:** Gijougo (擬情語)
 - **Category:** Feeling.
 - **Equivalent:** No exact equivalent.
+- **Source:** https://alu.jp/article/AJphA19vXxoI4183uULB
