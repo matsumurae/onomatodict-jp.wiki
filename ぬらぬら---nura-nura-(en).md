@@ -8,6 +8,10 @@ Sound [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?
 - **Type:** Gitaigo (擬態語)
 - **Category:** Liquid.
 - **Equivalent:** Wet; slimy; slowmo.
+- **Source:** 
+  - https://ncode.syosetu.com/n5184cm/88/
+  - https://ncode.syosetu.com/n4027dp/56/
+  - https://ncode.syosetu.com/n0432fz/31/
 
 **Usage**
 ```
