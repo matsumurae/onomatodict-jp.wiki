@@ -8,6 +8,9 @@
 - **Categoría:** Sentimiento.
 - **Onomatopeya:** BA-DUMP.
 - **Equivalente:** latido; saltar (de susto).
+- **Fuente:** 
+  - https://goiryoku.com/onomatopoeia/dokiltu/
+  - https://nihongokyoshi-net.com/2020/10/15/onomatopoeia-dokidoki/
 
 **Uso**
 ```
