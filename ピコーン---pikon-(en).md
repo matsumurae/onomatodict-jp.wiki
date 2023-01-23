@@ -8,3 +8,4 @@ Video [here](https://www.youtube.com/watch?v=cL6DfTodMCI)
 - **Type:** Giyougo (擬容語)
 - **Category:** Status.
 - **Equivalent:** Light bulb went on in my head or "ding-ding".
+- **Source:** https://alu.jp/article/AJphA19vXxoI4183uULB
