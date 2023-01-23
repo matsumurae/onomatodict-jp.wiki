@@ -9,6 +9,10 @@ Sound [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?
 - **Type:** Gitaigo (擬態語)
 - **Category:** Liquid.
 - **Equivalent:** Wet; slimy; smooth.
+- **Source:**
+  - https://ncode.syosetu.com/n4405cp/707/
+  - https://ncode.syosetu.com/n3125cg/230/
+  - https://goiryoku.com/onomatopoeia/nurunuru/
 
 **Usage**
 ```
