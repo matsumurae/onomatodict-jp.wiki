@@ -6,3 +6,4 @@
 - **Tipo:** Gijougo (擬情語)
 - **Categoría:** Sentimiento.
 - **Equivalente:** Sin equivalente exacto.
+- **Fuente:** https://alu.jp/article/AJphA19vXxoI4183uULB
