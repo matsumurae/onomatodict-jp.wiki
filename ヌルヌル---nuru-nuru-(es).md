@@ -9,7 +9,10 @@ Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php
 - **Tipo:** Gitaigo (擬態語)
 - **Categoría:** Líquido.
 - **Equivalencia:** Mojado; viscoso; fluido.
-
+- **Fuente:**
+  - https://ncode.syosetu.com/n4405cp/707/
+  - https://ncode.syosetu.com/n3125cg/230/
+  - https://goiryoku.com/onomatopoeia/nurunuru/
 
 **Uso**
 ```
