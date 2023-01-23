@@ -7,6 +7,7 @@
 - **Category:** Sigh.
 - **Onomatopoeia:** pant; haa; ha; sigh; blow; breath.
 - **Equivalent:** Sigh.
+- **Source:** https://www.nihongomaster.com/japanese/dictionary/word/148463/futsu-%E3%83%95%E3%83%83
 
 **Usage**
 
