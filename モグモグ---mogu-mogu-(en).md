@@ -8,6 +8,9 @@
 - **Category:** Action.
 - **Onomatopoeia:** munch munch.
 - **Equivalence:** chewing (food); mumbling; chewing one's words; squirming; wriggling.
+- **Source:**
+  - https://onomatoproject.com/terms/mogumogu.html
+  - https://nihongonosensei.net/?p=14083
 
 **Usage**
 ```
