@@ -11,8 +11,8 @@
 - **Onomatopoeia:** BA-DUMP BA-DUMP.
 - **Equivalent:** heartbeat; excited; nervous; have butterflies in stomach.
 - **Source:**
-  - 1. https://goiryoku.com/onomatopoeia/dokidoki/
-  - 2. https://nihongokyoshi-net.com/2020/10/15/onomatopoeia-dokidoki/.
+  - https://goiryoku.com/onomatopoeia/dokidoki/
+  - https://nihongokyoshi-net.com/2020/10/15/onomatopoeia-dokidoki/.
 
 **Usage**
 ```
