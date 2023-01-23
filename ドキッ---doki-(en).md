@@ -8,6 +8,9 @@
 - **Category:** Feeling.
 - **Onomatopoeia:** BA-DUMP.
 - **Equivalent:** thump; to jump (fear).
+- **Source:** 
+  - https://goiryoku.com/onomatopoeia/dokiltu/
+  - https://nihongokyoshi-net.com/2020/10/15/onomatopoeia-dokidoki/
 
 **Usage**
 ```
