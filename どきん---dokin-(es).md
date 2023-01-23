@@ -7,6 +7,7 @@
 - **Categoría:** Sentimiento.
 - **Onomatopeya:** BA-DUMP BA-DUMP.
 - **Equivalente:** pum-pum.
+- **Fuente:** https://goiryoku.com/onomatopoeia/dokinn-2/
 
 **Uso**
 ```
