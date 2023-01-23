@@ -11,6 +11,7 @@ Listen the audio [here](http://assets.languagepod101.com/dictionary/japanese/aud
 - **Category:** Speak.
 - **Onomatopoeia:** "escapes; secretly; secretly escapes; creep creep; sneaks away".
 - **Equivalent:** Sneaking; Rubbing; To move stealthily.
+- **Sources:** https://goiryoku.com/onomatopoeia/koso/
 
 **Usage**
 ```
