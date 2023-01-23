@@ -9,6 +9,7 @@ Audio [aquí](https://www.youtube.com/watch?v=Za430fjW2mEhttps://assets.language
 - **Tipo:** Gitaigo (擬態語)
 - **Categoría:** Humor.
 - **Equivalencia:** Sonrisa de oreja a oreja.
+- **Fuente:** https://goiryoku.com/onomatopoeia/niko/
 
 **Uso**
 ```
