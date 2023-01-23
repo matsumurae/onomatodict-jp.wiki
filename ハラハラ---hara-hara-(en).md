@@ -8,6 +8,9 @@
 - **Type:** Gijougo (擬情語)
 - **Category:** Feeling.
 - **Equivalent:** fluttering; nervous.
+- **Source:** 
+  - https://nihongokyoshi-net.com/2021/04/21/onomatopoeiaa-harahara/
+  - https://nihon5-bunka.net/onomatopoeia-harahara/
 
 **Usage**
 ```
