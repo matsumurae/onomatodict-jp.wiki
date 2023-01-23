@@ -4,4 +4,5 @@
 
 - **Tipo:** Giseigo (擬声語)
 - **Categoría:** Beber.
-- **Equivalencia:** –.
+- **Equivalencia:** -.
+- **Fuente:** https://alu.jp/article/AJphA19vXxoI4183uULB
