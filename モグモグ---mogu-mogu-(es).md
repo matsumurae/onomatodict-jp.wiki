@@ -8,6 +8,9 @@
 - **Categoría:** Acción.
 - **Onomatopeya:** masticar masticar.
 - **Equivalente:** masticar (comida); murmurando; comerse tus propias palabras; retorciéndose.
+- **Fuente:**
+  - https://onomatoproject.com/terms/mogumogu.html
+  - https://nihongonosensei.net/?p=14083
 
 **Uso**
 ```
