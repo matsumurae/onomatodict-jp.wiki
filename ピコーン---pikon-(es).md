@@ -8,3 +8,4 @@ Video [aquí](https://www.youtube.com/watch?v=cL6DfTodMCI)
 - **Tipo:** Giyougo (擬容語)
 - **Categoría:** Estado.
 - **Equivalencia:** Se me encendió una bombilla en la cabeza.
+- **Fuente:** https://alu.jp/article/AJphA19vXxoI4183uULB
