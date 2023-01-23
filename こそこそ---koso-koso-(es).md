@@ -11,6 +11,7 @@ Escucha el audio [aquí](http://assets.languagepod101.com/dictionary/japanese/au
 - **Categoría:** Hablar.
 - **Onomatopeya:** "escapa; secretamente; escapa secretamente; arrastrarse arrastrarse; se escabulle".
 - **Equivalencia:** Escabullirse; Frotarse; Moverse sigilosamente.
+- **Fuente:** https://goiryoku.com/onomatopoeia/koso/
 
 **Uso**
 ```
