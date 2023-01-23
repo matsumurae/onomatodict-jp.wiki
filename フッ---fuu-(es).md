@@ -7,6 +7,7 @@
 - **Categoría:** Suspiro.
 - **Onomatopeya:** jadeo; haa; ha; suspiro; soplo; aliento.
 - **Equivalencia:** Suspiro.
+- **Fuente:** https://www.nihongomaster.com/japanese/dictionary/word/148463/futsu-%E3%83%95%E3%83%83
 
 **Uso**
 
