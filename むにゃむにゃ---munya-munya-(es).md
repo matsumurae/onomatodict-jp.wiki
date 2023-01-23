@@ -6,6 +6,7 @@
 - **Categoría:** Acción.
 - **Onomatopeya:** murmurar murmurar (dormido).
 - **Equivalente:** murmurar.
+- **Fuente:** https://goiryoku.com/onomatopoeia/munyamunya/
 
 **Uso**
 ```
