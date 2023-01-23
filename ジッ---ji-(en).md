@@ -10,6 +10,9 @@
 - **Category:** Fire.
 - **Onomatopoeia:** fire; alarm; staring; be quiet without moving.
 - **Equivalent:** lites; flame; staring at.
+- **Sources:**
+  - http://sura-sura.com/archives/2432.html
+  - https://goiryoku.com/onomatopoeia/ziltu/
 
 **Examples**
 ```
