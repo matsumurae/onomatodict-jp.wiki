@@ -9,6 +9,9 @@
 - **Categoría:** movimiento.
 - **Onomatopeya:** girarse.
 - **Equivalencia:** Darse la vuelta; girarse rápidamente; giro completo; entorno ligero; redondo y encantador.
+- **Fuente:** 
+  - http://sura-sura.com/archives/1759.html
+  - https://ncode.syosetu.com/n4940de/36/
 
 **Uso**
 ```
