@@ -8,3 +8,4 @@ Listen the audio [here](https://assets.languagepod101.com/dictionary/japanese/au
 - **Type:** Giyougo (擬容語)
 - **Category:** Clothes.
 - **Equivalent:** No exact equivalent.
+- **Source:** https://alu.jp/article/AJphA19vXxoI4183uULB
