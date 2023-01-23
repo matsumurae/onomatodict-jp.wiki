@@ -1,6 +1,6 @@
 ![mochi-mochi](https://image.itmedia.co.jp/nl/articles/1703/29/taro_170327mochimochi01.jpg)
 
-[Video aquí](https://zoro.to/watch/freshly-baked-japan-586?ep=11423).
+[Video aquí](https://zoro.to/watch/freshly-baked-japan-586?ep=11423). [Audio aquí](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=もちもち).
 
 > 1. Comida blanda y pegajosa.
 > 2. Aspecto fresco y tenso del cuerpo humano.
