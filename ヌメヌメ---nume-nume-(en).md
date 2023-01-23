@@ -6,6 +6,9 @@
 - **Type:** Gitaigo (擬態語)
 - **Category:** Liquid.
 - **Equivalent:** Wet; slimy; smooth; slippery.
+- **Sources:**
+  - https://ncode.syosetu.com/n2674cv/1/
+  - https://ncode.syosetu.com/n6774eh/284/
 
 **Usage**
 ```
