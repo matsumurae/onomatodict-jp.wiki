@@ -7,6 +7,7 @@
 - **Category:** Feeling.
 - **Onomatopoeia:** BA-DUMP BA-DUMP.
 - **Equivalent:** thump-thump.
+- **Source:** https://goiryoku.com/onomatopoeia/dokinn-2/
 
 **Usage**
 ```
