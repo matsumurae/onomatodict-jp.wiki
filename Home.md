@@ -66,6 +66,7 @@ Welcome to Onomatodict wiki!
 ## S
 
 - [[Sa / さっ (No sound)|さっ---sa-(en)]]
+- [[Shiko-Shiko / しこしこ (No sound)|しこしこ---shiko-shiko-(en)]]
 - [[Subaboo / スバブー (No sound)|スバブー---subaboo-(en)]]
 - [[Suu / すぅー (No sound)|すぅー---suu-(en)]]
 
