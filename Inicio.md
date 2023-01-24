@@ -38,6 +38,7 @@
 
 ## M
 
+- [[Mocchiri / もっちり|もっちり---mocchiri-(en)]]
 - [[Mochi-Mochi / もちもち|もちもち---mochi-mochi-(es)]]
 - [[Mochi / もちっ|もちっ---mochi-(es)]]
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(es)]]
