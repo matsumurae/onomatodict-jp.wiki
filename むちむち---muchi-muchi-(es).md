@@ -17,7 +17,7 @@
 ¡Mis brazos se están poniendo gordos, necesito perder algo de peso!
 ```
 
-**Related**
+**Relacionado**
 
 - Mochi-Mochi / もちもち
 - Mochi / もちっ
