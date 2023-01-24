@@ -67,6 +67,7 @@
 #### P
 
 - **ピコーン** [[English|ピコーン---pikon-(en)]] · [[Español|ピコーン---pikon-(es)]]
+- **ぷにぷに** [[English|ぷにぷに---puni-puni-(en)]] · [[Español|ぷにぷに---puni-puni-(es)]]
 
 #### S
 
