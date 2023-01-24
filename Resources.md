@@ -33,6 +33,7 @@ This is where the info was taken from.
 - [擬音語・擬態語―50音順](https://www.rondely.com/zakkaya/dic5/gt5.htm)
 - [Eiraku](https://ei-raku.com/2018/04/tadoku-gion/)
 - [Sura-sura](http://sura-sura.com/)
+- [オノマトメ](http://onomatome.blog.jp/)
 
 ### Dictionary
 - [Jisho](https://jisho.org/)
