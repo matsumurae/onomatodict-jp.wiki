@@ -23,3 +23,4 @@
 - Mochi / もちっ
 - Mocchiri / もっちり
 - Puni-Puni / ぷにぷに
+- Muchi / むちっ
