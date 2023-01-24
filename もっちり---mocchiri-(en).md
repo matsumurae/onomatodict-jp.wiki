@@ -24,5 +24,6 @@ High-quality fluffy bread is popular.
 
 - Mochi-Mochi / もちもち
 - Mochi / もちっ
-- Mocchiri / もっちり
 - Puni-Puni / ぷにぷに
+- Muchi-Muchi / むちむち
+- Muchi / むちっ
