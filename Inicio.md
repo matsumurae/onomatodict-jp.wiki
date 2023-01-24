@@ -38,13 +38,13 @@
 
 ## M
 
-- [[Mocchiri / もっちり|もっちり---mocchiri-(es)]]
+- [[Mocchiri / もっちり (Sin audio)|もっちり---mocchiri-(es)]]
 - [[Mochi-Mochi / もちもち|もちもち---mochi-mochi-(es)]]
-- [[Mochi / もちっ|もちっ---mochi-(es)]]
+- [[Mochi / もちっ (Sin audio)|もちっ---mochi-(es)]]
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(es)]]
 - [[Mote-Mote / モテモテ|モテモテ---mote-mote-(es)]]
-- [[Muchi-Muchi / むちむち|むちむち---muchi-muchi-(es)]]
-- [[Muchi / むちっ|むちっ---muchi-(es)]]
+- [[Muchi-Muchi / むちむち (Sin audio)|むちむち---muchi-muchi-(es)]]
+- [[Muchi / むちっ (Sin audio)|むちっ---muchi-(es)]]
 - [[Munya-Munya / むにゃむにゃ|むにゃむにゃ---munya-munya-(es)]]
 
 ## N
