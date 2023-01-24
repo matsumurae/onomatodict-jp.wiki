@@ -43,3 +43,5 @@ Stretch out one's plump cheeks.
 - Mochi / もちっ
 - Mocchiri / もっちり
 - Puni-Puni / ぷにぷに
+- Muchi-Muchi / むちむち
+- Muchi / むちっ
