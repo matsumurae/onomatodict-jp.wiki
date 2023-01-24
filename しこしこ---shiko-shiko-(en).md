@@ -1,6 +1,8 @@
 ![shiko-shiko](http://sura-sura.com/wp-content/uploads/2016/05/92060bed902e44448778776d11a59dc7.jpg)
 
-> Inhale sound (used for smoke).
+> 1. The feeling of being elastic and chewy when chewed.
+> 2. To be persistently and vigorously active.
+> 3. Indicates the continuation of a humble activity.
 
 - **Type:** Gitaigo (擬態語)
 - **Category:** Action / status.
