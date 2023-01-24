@@ -24,5 +24,6 @@ El pan esponjoso de alta calidad es popular.
 
 - Mochi-Mochi / もちもち
 - Mochi / もちっ
-- Mocchiri / もっちり
 - Puni-Puni / ぷにぷに
+- Muchi-Muchi / むちむち
+- Muchi / むちっ
