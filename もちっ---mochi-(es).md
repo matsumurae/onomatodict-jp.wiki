@@ -31,3 +31,5 @@ Pan masticable.
 - Mochi-Mochi / もちもち
 - Mocchiri / もっちり
 - Puni-Puni / ぷにぷに
+- Muchi-Muchi / むちむち
+- Muchi / むちっ
