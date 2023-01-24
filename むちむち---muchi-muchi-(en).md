@@ -24,3 +24,4 @@ My arms are getting fat, I need to lose some weight!
 - Mochi / もちっ
 - Mocchiri / もっちり
 - Puni-Puni / ぷにぷに
+- Muchi / むちっ
