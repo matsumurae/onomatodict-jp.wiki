@@ -1,4 +1,4 @@
-![mochi](https://image.itmedia.co.jp/nl/articles/1703/29/taro_170327mochimochi01.jpg)
+![mochi](https://cdn.mofmo.jp/v3/640/imeditor_storage/1/article/20201218103338-ren6q.jpg)
 
 > 1. Elastic and sticky texture, soft.
 
