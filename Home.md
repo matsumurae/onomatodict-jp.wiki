@@ -38,6 +38,7 @@ Welcome to Onomatodict wiki!
 
 ## M
 
+- [[Mocchiri / もっちり|もっちり---mocchiri-(en)]]
 - [[Mochi-Mochi / もちもち|もちもち---mochi-mochi-(en)]]
 - [[Mochi / もちっ|もちっ---mochi-(en)]]
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(en)]]
