@@ -1,6 +1,8 @@
 ![shiko-shiko](http://sura-sura.com/wp-content/uploads/2016/05/92060bed902e44448778776d11a59dc7.jpg)
 
-> Sonido al inhalar (usado para fumar).
+> 1. La sensación de ser elástico y masticable cuando se mastica.
+> 2. Ser persistente y enérgicamente activo.
+> 3. Indica la continuación de una actividad humilde.
 
 - **Tipo:** Gitaigo (擬態語)
 - **Categoría:** Acción / estado.
