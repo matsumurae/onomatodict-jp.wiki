@@ -44,6 +44,7 @@ Welcome to Onomatodict wiki!
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(en)]]
 - [[Mote-Mote / モテモテ|モテモテ---mote-mote-(en)]]
 - [[Muchi-Muchi / むちむち|むちむち---muchi-muchi-(en)]]
+- [[Muchi / むちっ|むちっ---muchi-(en)]]
 - [[Munya-Munya / むにゃむにゃ|むにゃむにゃ---munya-munya-(en)]]
 
 ## N
