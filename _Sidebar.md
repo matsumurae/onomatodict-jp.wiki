@@ -76,6 +76,7 @@
 #### S
 
 - **さっ** [[English|さっ---sa-(en)]] · [[Español|さっ---sa-(es)]]
+- **しこしこ** [[English|しこしこ---shiko-shiko-(en)]] · [[Español|しこしこ---shiko-shiko-(es)]]
 - **スバブー** [[English|スバブー---subaboo-(en)]] · [[Español|スバブー---subaboo-(es)]]
 - **すぅー** [[English|すぅー---suu-(en)]] · [[Español|すぅー---suu-(es)]]
 
