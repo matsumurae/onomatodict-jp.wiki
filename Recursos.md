@@ -5,6 +5,8 @@ Estos son los sitios de donde ha salido la información.
 ### Onomatopeya
 #### Español
 - [Guía onomatopeyas](https://kizunaclub.com/blog/2016/01/27/la-guia-absoluta-de-onomatopeyas-japonesas/)
+- [La onomatopeya en japonés y su representación lexicográfica](https://gredos.usal.es/bitstream/10366/128798/1/DTI_RuizMart%C3%ADnezD_Onomatopeyajapon%C3%A9srepresentaci%C3%B3n.pdf)
+- [OnomatopeaDictionary](https://web.archive.org/web/20111107091031/https://www.tufs.ac.jp/st/club/sevilla/OnomatopeaDictionary.pdf)
 
 #### Inglés
 - [Onomatopoeiamean](https://onomatopoeiamean.info/)
