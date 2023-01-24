@@ -1,7 +1,5 @@
 ![munya-munya](https://nihon5-bunka.net/wp-content/uploads/2019/07/munyamunya-300x200.jpg)
 
-[Anime Shirokuma cafe: minuto 12:48](https://zoro.to/watch/polar-bear-cafe-607?ep=11721). [Audio aquí](http://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=モテモテ).
-
 > 1. Persona que habla mientras duerme de forma que es difícil escuchar lo que se dice.
 
 - **Tipo:** Giyougo (擬容語).
