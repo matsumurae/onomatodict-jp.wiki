@@ -5,12 +5,12 @@ If it's something tangible, it might be in the `giongo` category or its subcateg
 To give you an idea:
 
 1. `giongo` includes everything that has a sound source (ie you can hear the sound).
-  1. `giongo` is the category for **sound effects**. Basically noise.
-  2. `giseigo` for **human (hahaha) and animal (pio pio) onomatopoeias**. In short, voices.
+     1. `giongo` is the category for **sound effects**. Basically noise.
+     2. `giseigo` for **human (hahaha) and animal (pio pio) onomatopoeias**. In short, voices.
 2. `gitaigo` includes anything that comes from a soundless source (ie you won't hear any noise here).
-  1. `gitaigo` is the category for the **states and actions of inanimate beings**.
-  2. `giyougo` to **describe states and actions of animate beings**.
-  3. `gijougo` for **human emotions and feelings**.
+     1. `gitaigo` is the category for the **states and actions of inanimate beings**.
+     2. `giyougo` to **describe states and actions of animate beings**.
+     3. `gijougo` for **human emotions and feelings**.
 
 # Onomatopoeia classification
 
