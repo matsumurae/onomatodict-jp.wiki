@@ -57,6 +57,7 @@ Welcome to Onomatodict wiki!
 ## P
 
 - [[Pikon / ピコーン (No sound)|ピコーン---pikon-(en)]]
+- [[Puni-Puni / ぷにぷに|ぷにぷに---puni-puni-(en)]]
 
 ## S
 
