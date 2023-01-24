@@ -66,6 +66,7 @@
 ## S
 
 - [[Sa / さっ (Sin audio)|さっ---sa-(es)]]
+- [[Shiko-Shiko / しこしこ (Sin audio)|しこしこ---shiko-shiko-(es)]]
 - [[Subaboo / スバブー (Sin audio)|スバブー---subaboo-(es)]]
 - [[Suu / すぅー (Sin audio)|すぅー---suu-(es)]]
 
