@@ -38,13 +38,13 @@ Welcome to Onomatodict wiki!
 
 ## M
 
-- [[Mocchiri / もっちり|もっちり---mocchiri-(en)]]
+- [[Mocchiri / もっちり (No sound)|もっちり---mocchiri-(en)]]
 - [[Mochi-Mochi / もちもち|もちもち---mochi-mochi-(en)]]
-- [[Mochi / もちっ|もちっ---mochi-(en)]]
+- [[Mochi / もちっ (No sound)|もちっ---mochi-(en)]]
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(en)]]
 - [[Mote-Mote / モテモテ|モテモテ---mote-mote-(en)]]
-- [[Muchi-Muchi / むちむち|むちむち---muchi-muchi-(en)]]
-- [[Muchi / むちっ|むちっ---muchi-(en)]]
+- [[Muchi-Muchi / むちむち (No sound)|むちむち---muchi-muchi-(en)]]
+- [[Muchi / むちっ (No sound)|むちっ---muchi-(en)]]
 - [[Munya-Munya / むにゃむにゃ|むにゃむにゃ---munya-munya-(en)]]
 
 ## N
