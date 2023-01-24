@@ -53,6 +53,7 @@
 - **もちっ** [[English|もちっ---mochi-(en)]] · [[Español|もちっ---mochi-(es)]]
 - **モグモグ** [[English|モグモグ---mogu-mogu-(en)]] · [[Español|モグモグ---mogu-mogu-(es)]]
 - **モテモテ** [[English|モテモテ---mote-mote-(en)]] · [[Español|モテモテ---mote-mote-(es)]]
+- **むちむち** [[English|むちむち---muchi-muchi-(en)]] · [[Español|むちむち---muchi-muchi-(es)]]
 - **むにゃむにゃ** [[English|むにゃむにゃ---munya-munya-(en)]] · [[Español|むにゃむにゃ---munya-munya-(es)]]
 
 #### N
