@@ -39,6 +39,7 @@
 ## M
 
 - [[Mochi-Mochi / もちもち|もちもち---mochi-mochi-(es)]]
+- [[Mochi / もちっ|もちっ---mochi-(es)]]
 - [[Mogu-Mogu / モグモグ|モグモグ---mogu-mogu-(es)]]
 - [[Mote-Mote / モテモテ|モテモテ---mote-mote-(es)]]
 - [[Munya-Munya / むにゃむにゃ|むにゃむにゃ---munya-munya-(es)]]
