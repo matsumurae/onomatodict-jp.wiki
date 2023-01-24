@@ -57,6 +57,7 @@
 ## P
 
 - [[Pikon / ピコーン (Sin audio)|ピコーン---pikon-(es)]]
+- [[Puni-Puni / ぷにぷに|ぷにぷに---puni-puni-(es)]]
 
 ## S
 
