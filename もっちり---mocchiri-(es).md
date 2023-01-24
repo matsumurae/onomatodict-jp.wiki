@@ -20,7 +20,7 @@ Me encantaría tener un bagel masticable para el desayuno.
 El pan esponjoso de alta calidad es popular.
 ```
 
-**Related**
+**Relacionado**
 
 - Mochi-Mochi / もちもち
 - Mochi / もちっ
