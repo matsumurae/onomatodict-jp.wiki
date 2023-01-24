@@ -43,3 +43,5 @@ Estire las mejillas regordetas.
 - Mochi / もちっ
 - Mocchiri / もっちり
 - Puni-Puni / ぷにぷに
+- Muchi-Muchi / むちむち
+- Muchi / むちっ
