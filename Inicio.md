@@ -20,6 +20,7 @@
 
 ## G
 
+- [[Gaku-Gaku / がくがく|がくがく---gaku-gaku-(es)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(es)]]
 
 ## H
