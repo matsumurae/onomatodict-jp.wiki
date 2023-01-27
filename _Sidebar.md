@@ -5,6 +5,7 @@
 ### Project info
 
 - [[About the project|About]] · [[Sobre el proyecto|Sobre Onomatodict]]
+- [[Changelog|https://github.com/matsumurae/onomatodict-jp/wiki/Changelog]] · [[Registro de cambios|https://github.com/matsumurae/onomatodict-jp/wiki/Registro-de-cambios]]
 - [[Where the info was taken from|Resources]] · [[De dónde ha salido la info|Recursos]]
 - [[Onomatopoeia classification|Onomatopoeia-classification]] · [[Clasificación de las onomatopeyas|Clasificación-onomatopeyas]]
 
