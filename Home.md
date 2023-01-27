@@ -16,6 +16,7 @@ Welcome to Onomatodict wiki!
 ## F
 
 - [[Fu / フッ (No sound)|フッ---fuu-(en)]]
+- [[Fura-Fura / ふらふら|ふらふら---fura-fura-(en)]]
 
 ## G
 
