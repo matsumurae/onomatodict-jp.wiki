@@ -30,6 +30,7 @@
 
 #### G
 
+- **がくがく** [[English|がくがく---gaku-gaku-(en)]] · [[Español|がくがく---gaku-gaku-(es)]]
 - **ギュニュッ** [[English|ギュニュッ---gyunyu-(en)]] · [[Español|ギュニュッ---gyunyu-(es)]]
 
 #### H
