@@ -2,9 +2,7 @@
 
 ![fura-fura](https://illust-wp.com/wp-content/uploads/2018/12/fdb0358fbe532480fd9690bf1c9e47bd.png)
 
-Sound [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ふらふら).
-
-### English
+Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ふらふら).
 
 > 1. Inability to stand up straight and a swaying of the body.
 > 2. Inability to formulate an attitude, opinion, etc.
