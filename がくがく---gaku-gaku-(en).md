@@ -1,4 +1,6 @@
-![gaku-gaku](https://blogimg.goo.ne.jp/user_image/7e/6b/125dd1485eb6e37641d5bd102c424d6f.png)
+![gaku-gaku](https://s1.mbbcdnv1.xyz/file/img-mbuddy/manga/one-piece/chapter-575-silent-anger/3.jpg)
+
+*One piece: chapter 575*
 
 Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=がくがく).
 
