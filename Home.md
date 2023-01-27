@@ -21,6 +21,7 @@ Welcome to Onomatodict wiki!
 ## G
 
 - [[Gaku-Gaku / がくがく|がくがく---gaku-gaku-(en)]]
+- [[Gura-Gura / ぐらぐら|ぐらぐら---gura-gura-(en)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(en)]]
 
 ## H
