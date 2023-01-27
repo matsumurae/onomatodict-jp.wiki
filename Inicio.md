@@ -21,6 +21,7 @@
 ## G
 
 - [[Gaku-Gaku / がくがく|がくがく---gaku-gaku-(es)]]
+- [[Gura-Gura / ぐらぐら|ぐらぐら---gura-gura-(es)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(es)]]
 
 ## H
