@@ -8,7 +8,7 @@ New words added.
 - Gaku-Gaku / がくがく
 - Gura-Gura / ぐらぐら
 
-### Changed
+### Changed
 
 - Update some imgs to reference to the full manga page. 
 - Convert description string to an array so it can hold more than one meaning. ATM it was a string with \n used to separate each option but this is a better approach to maintain the code.
@@ -82,7 +82,7 @@ New words added.
 - Hiso-Hiso / ヒソヒソ
 - Koso-Koso / こそこそ
 
-### Changes
+### Changed
 
 - Add new data sources and a readme in each letter folder.
 - Add onomatopoeia category to each word.
