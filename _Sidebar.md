@@ -26,6 +26,7 @@
 #### F
 
 - **フッ** [[English|フッ---fuu-(en)]] · [[Español|フッ---fuu-(es)]]
+- **ふらふら** [[English|ふらふら---fura-fura-(en)]] · [[Español|ふらふら---fura-fura-(es)]]
 
 #### G
 
