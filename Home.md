@@ -20,6 +20,7 @@ Welcome to Onomatodict wiki!
 
 ## G
 
+- [[Gaku-Gaku / がくがく|がくがく---gaku-gaku-(en)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(en)]]
 
 ## H
