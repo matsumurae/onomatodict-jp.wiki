@@ -1,4 +1,6 @@
-![gura-gura](https://i.pinimg.com/564x/13/39/09/133909ab08437b959fa175044e7d703a.jpg)
+![gura-gura](https://s1.mbbcdnv5.xyz/file/img-mbuddy/manga/ajin/chapter-3-file-03-the-escape-and-the-threat/36.jpg)
+
+*Ajin: Capítulo 3*
 
 Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぐらぐら).
 
