@@ -2,7 +2,7 @@
 
 *Ajin: Capítulo 3*
 
-Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぐらぐら).
+Audio [aquí](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぐらぐら).
 
 > 1. El estado de cosas que vibrando e inestables.
 > 2. Un evento repentino que te altera.
