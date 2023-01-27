@@ -16,6 +16,7 @@
 ## F
 
 - [[Fu / フッ (Sin audio)|フッ---fuu-(es)]]
+- [[Fura-Fura / ふらふら|ふらふら---fura-fura-(es)]]
 
 ## G
 
