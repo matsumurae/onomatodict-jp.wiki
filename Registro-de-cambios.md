@@ -5,8 +5,8 @@ Añadidas nuevas palabras.
 ### Añadido
 
 - Butsu-Butsu / ぶつぶつ
-- Guji-Guji / ぐじぐじ (No sound)
-- Guchi-Guchi / ぐちぐち (No sound)
+- Guji-Guji / ぐじぐじ
+- Guchi-Guchi / ぐちぐち
 - Guzu-Guzu / ぐずぐず
 
 ***
