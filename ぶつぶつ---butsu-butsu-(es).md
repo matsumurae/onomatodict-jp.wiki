@@ -14,7 +14,7 @@
 - **Categoría:** Voz.
 - **Onomatopeya:** mascullar mascullar; murmurar murmurar; refunfuñando; quejumbroso; murmullo.
 - **Equivalente:** gimiendo; quejándose.
-- **Source:**
+- **Fuente:**
   - https://nihongokyoshi-net.com/2021/03/18/onomatopoeia-butsubutsu/
   - https://goiryoku.com/onomatopoeia/butubutu/
 
