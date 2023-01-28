@@ -2,13 +2,13 @@
 
 [Anime Toradora!: minute 11:33](https://zoro.to/watch/toradora-232?ep=4954). Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぶつぶつ).
 
-> Murmuring or talking in a low voice
-> Saying things in a whisper (talking to oneself)
-> Complaint made in a whisper or low voice
-> Appearance of small grainy or foamy things being formed
-> State or sound of cutting things until they are small and fine
-> Sound of boiling as if bubbling
-> Having a lot of small bumps or pimples
+> 1. Murmuring or talking in a low voice
+> 2. Saying things in a whisper (talking to oneself)
+> 3. Complaint made in a whisper or low voice
+> 4. Appearance of small grainy or foamy things being formed
+> 5. State or sound of cutting things until they are small and fine
+> 6. Sound of boiling as if bubbling
+> 7. Having a lot of small bumps or pimples
 
 - **Type:** Giyougo (擬容語)
 - **Category:** Voice.
