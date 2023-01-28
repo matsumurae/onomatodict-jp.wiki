@@ -38,3 +38,7 @@ Oh no, I’ve got a pimple-like bump on my back.
 魚をぶつぶつと一口サイズに切ります
 Cut the fish into bite-sized pieces.
 ```
+
+**Related**
+
+- Guchi-Guchi / ぐちぐち
