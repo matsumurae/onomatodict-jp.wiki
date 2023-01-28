@@ -4,7 +4,8 @@ Welcome to Onomatodict wiki!
 
 ## B
 
-- [[びくっ / Biku (No sound)|びくっ---biku-(en)]]
+- [[Biku / びくっ (No sound)|びくっ---biku-(en)]]
+- [[Butsu-Butsu / ぶつぶつ|ぶつぶつ---butsu-butsu-(en)]] · 
 
 ## D
 
