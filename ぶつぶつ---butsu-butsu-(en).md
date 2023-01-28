@@ -42,3 +42,4 @@ Cut the fish into bite-sized pieces.
 **Related**
 
 - Guchi-Guchi / ぐちぐち
+- Guji-Guji / ぐじぐじ
