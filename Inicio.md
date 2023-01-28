@@ -5,6 +5,7 @@
 ## B
 
 - [[びくっ / Biku (Sin audio)|びくっ---biku-(es)]]
+- [[Butsu-Butsu / ぶつぶつ|ぶつぶつ---butsu-butsu-(es)]]
 
 ## D
 
