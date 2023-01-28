@@ -1,6 +1,6 @@
 ![butsu-butsu](https://pbs.twimg.com/media/FGA1L7XXoAUoaeH.jpg)
 
-[Anime Toradora!: minute 11:33](https://zoro.to/watch/toradora-232?ep=4954). Audio [here](ttps://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぶつぶつ).
+[Anime Toradora!: minute 11:33](https://zoro.to/watch/toradora-232?ep=4954). Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぶつぶつ).
 
 > Murmuring or talking in a low voice
 > Saying things in a whisper (talking to oneself)
