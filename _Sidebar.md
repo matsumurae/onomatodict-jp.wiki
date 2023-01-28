@@ -36,6 +36,7 @@
 - **ぐちぐち** [[English|ぐちぐち---guchi-guchi-(en)]] · [[Español|ぐちぐち---guchi-guchi-(es)]]
 - **ぐじぐじ** [[English|ぐじぐじ---Guji-Guji-(en)]] · [[Español|ぐじぐじ---Guji-Guji-(es)]]
 - **ぐらぐら** [[English|ぐらぐら---gura-gura-(en)]] · [[Español|ぐらぐら---gura-gura-(es)]]
+- **ぐずぐず** [[English|ぐずぐず---guzu-guzu-(en)]] · [[Español|ぐずぐず---guzu-guzu-(es)]]
 - **ギュニュッ** [[English|ギュニュッ---gyunyu-(en)]] · [[Español|ギュニュッ---gyunyu-(es)]]
 
 #### H
