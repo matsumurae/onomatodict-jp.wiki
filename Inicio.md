@@ -22,6 +22,7 @@
 ## G
 
 - [[Gaku-Gaku / がくがく|がくがく---gaku-gaku-(es)]]
+- [[Guchi-Guchi / ぐちぐち (Sin audio)|ぐちぐち---guchi-guchi-(es)]]
 - [[Gura-Gura / ぐらぐら|ぐらぐら---gura-gura-(es)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(es)]]
 
