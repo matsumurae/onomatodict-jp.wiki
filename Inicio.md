@@ -23,6 +23,7 @@
 
 - [[Gaku-Gaku / がくがく|がくがく---gaku-gaku-(es)]]
 - [[Guchi-Guchi / ぐちぐち (Sin audio)|ぐちぐち---guchi-guchi-(es)]]
+- [[Guji-Guji / ぐじぐじ (Sin audio)|ぐじぐじ---Guji-Guji-(es)]]
 - [[Gura-Gura / ぐらぐら|ぐらぐら---gura-gura-(es)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(es)]]
 
