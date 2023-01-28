@@ -25,6 +25,7 @@
 - [[Guchi-Guchi / ぐちぐち (Sin audio)|ぐちぐち---guchi-guchi-(es)]]
 - [[Guji-Guji / ぐじぐじ (Sin audio)|ぐじぐじ---Guji-Guji-(es)]]
 - [[Gura-Gura / ぐらぐら|ぐらぐら---gura-gura-(es)]]
+- [[Guzu-Guzu / ぐずぐず|ぐずぐず---guzu-guzu-(es)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(es)]]
 
 ## H
