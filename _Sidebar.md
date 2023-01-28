@@ -33,6 +33,7 @@
 #### G
 
 - **がくがく** [[English|がくがく---gaku-gaku-(en)]] · [[Español|がくがく---gaku-gaku-(es)]]
+- **ぐちぐち** [[English|ぐちぐち---guchi-guchi-(en)]] · [[Español|ぐちぐち---guchi-guchi-(es)]]
 - **ぐらぐら** [[English|ぐらぐら---gura-gura-(en)]] · [[Español|ぐらぐら---gura-gura-(es)]]
 - **ギュニュッ** [[English|ギュニュッ---gyunyu-(en)]] · [[Español|ギュニュッ---gyunyu-(es)]]
 
