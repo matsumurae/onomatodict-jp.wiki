@@ -23,6 +23,7 @@ Welcome to Onomatodict wiki!
 
 - [[Gaku-Gaku / がくがく|がくがく---gaku-gaku-(en)]]
 - [[Guchi-Guchi / ぐちぐち (No sound)|ぐちぐち---guchi-guchi-(en)]]
+- [[Guji-Guji / ぐじぐじ (No sound)|ぐじぐじ---Guji-Guji-(en)]]
 - [[Gura-Gura / ぐらぐら|ぐらぐら---gura-gura-(en)]]
 - [[Gyunyu / ギュニュッ|ギュニュッ---gyunyu-(en)]]
 
