@@ -2,7 +2,7 @@
 
 Añadidas nuevas palabras.
 
-### Añadido
+### Añadido
 
 - Butsu-Butsu / ぶつぶつ
 - Guji-Guji / ぐじぐじ
