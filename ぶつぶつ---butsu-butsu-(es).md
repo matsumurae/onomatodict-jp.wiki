@@ -11,7 +11,7 @@
 > Tener muchos pequeños bultos o granos
 
 - **Tipo:** Giyougo (擬容語)
-- **Categoría:** Hablar.
+- **Categoría:** Voz.
 - **Onomatopeya:** mascullar mascullar; murmurar murmurar; refunfuñando; quejumbroso; murmullo.
 - **Equivalente:** gimiendo; quejándose.
 
