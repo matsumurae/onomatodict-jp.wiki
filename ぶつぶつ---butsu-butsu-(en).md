@@ -11,7 +11,7 @@
 > Having a lot of small bumps or pimples
 
 - **Type:** Giyougo (擬容語)
-- **Category:** Speak.
+- **Category:** Voice.
 - **Onomatopoeia:** mumble mumble; mutter mutter; grumbling; complaining; muttering.
 - **Equivalent:** moaning; complaining.
 
