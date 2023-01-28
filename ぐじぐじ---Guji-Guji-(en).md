@@ -1,3 +1,5 @@
+Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぐじぐじ).
+
 > 1. A voice that is difficult to understand
 > 2. An attitude that is not in tune with the situation
 > 3. Complaining or making excuses
