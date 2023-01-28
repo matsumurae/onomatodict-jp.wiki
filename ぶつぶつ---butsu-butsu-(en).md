@@ -14,6 +14,9 @@
 - **Category:** Voice.
 - **Onomatopoeia:** mumble mumble; mutter mutter; grumbling; complaining; muttering.
 - **Equivalent:** moaning; complaining.
+- **Source:**
+  - https://nihongokyoshi-net.com/2021/03/18/onomatopoeia-butsubutsu/
+  - https://goiryoku.com/onomatopoeia/butubutu/
 
 **Usage**
 ```
