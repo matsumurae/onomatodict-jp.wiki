@@ -1,3 +1,16 @@
+## 2023-01-28
+
+New words added.
+
+### Added
+
+- Butsu-Butsu / ぶつぶつ
+- Guji-Guji / ぐじぐじ
+- Guchi-Guchi / ぐちぐち
+- Guzu-Guzu / ぐずぐず
+
+***
+
 ## 2023-01-27
 
 New words added.
