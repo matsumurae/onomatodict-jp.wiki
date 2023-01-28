@@ -2,13 +2,13 @@
 
 [Anime Toradora!: minute 11:33](https://zoro.to/watch/toradora-232?ep=4954). Audio [here](https://assets.languagepod101.com/dictionary/japanese/audiomp3.php?kana=ぶつぶつ).
 
-> Murmurar o hablar en voz baja",
-> Decir cosas en un susurro (para sí mismo)
-> Protestar entre susurros o en voz baja
-> Aspecto de pequeñas cosas granulosas o espumosas que se forman
-> Estado o sonido de cortar cosas hasta que queden pequeñas y finas
-> Sonido de ebullición como si burbujeara
-> Tener muchos pequeños bultos o granos
+> 1. Murmurar o hablar en voz baja",
+> 2. Decir cosas en un susurro (para sí mismo)
+> 3. Protestar entre susurros o en voz baja
+> 4. Aspecto de pequeñas cosas granulosas o espumosas que se forman
+> 5. Estado o sonido de cortar cosas hasta que queden pequeñas y finas
+> 6. Sonido de ebullición como si burbujeara
+> 7. Tener muchos pequeños bultos o granos
 
 - **Tipo:** Giyougo (擬容語)
 - **Categoría:** Voz.
