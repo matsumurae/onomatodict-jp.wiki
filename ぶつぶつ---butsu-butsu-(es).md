@@ -42,3 +42,4 @@ Cortar el pescado en trozos del tamaño de un bocado.
 **Relacionado**
 
 - Guchi-Guchi / ぐちぐち
+- Guji-Guji / ぐじぐじ
