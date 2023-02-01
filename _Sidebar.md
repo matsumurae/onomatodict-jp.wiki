@@ -16,6 +16,7 @@
 #### B
 
 - **びくっ** [[English|びくっ---biku-(en)]] · [[Español|びくっ---biku-(es)]]
+- **ぼろぼろ** [[English|ぼろぼろ---boro-boro-(en)]] · [[Español|ぼろぼろ---boro-boro-(es)]]
 - **ぶつぶつ** [[English|ぶつぶつ---butsu-butsu-(en)]] · [[Español|ぶつぶつ---butsu-butsu-(es)]]
 
 #### D
