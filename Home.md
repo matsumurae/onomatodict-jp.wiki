@@ -5,6 +5,7 @@ Welcome to Onomatodict wiki!
 ## B
 
 - [[Biku / びくっ (No sound)|びくっ---biku-(en)]]
+- [[Boro-Boro / ぼろぼろ|ぼろぼろ---boro-boro-(en)]]
 - [[Butsu-Butsu / ぶつぶつ|ぶつぶつ---butsu-butsu-(en)]]
 
 ## D
