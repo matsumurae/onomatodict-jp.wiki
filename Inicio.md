@@ -5,7 +5,7 @@
 ## B
 
 - [[Biku / びくっ (Sin audio)|びくっ---biku-(es)]]
-[[Boro-Boro / ぼろぼろ|ぼろぼろ---boro-boro-(es)]]
+- [[Boro-Boro / ぼろぼろ|ぼろぼろ---boro-boro-(es)]]
 - [[Butsu-Butsu / ぶつぶつ|ぶつぶつ---butsu-butsu-(es)]]
 
 ## D
