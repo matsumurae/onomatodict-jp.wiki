@@ -4,7 +4,8 @@
 > 2. Chirping of insects.
 > 3. Noise of alarm, buzzers or other alarms.
 > 4. Being quiet without moving one's body.
-> 5. Staring at something without averting one's eyes. \n 6. Concentrating, looking and thinking carefully.
+> 5. Staring at something without averting one's eyes.
+> 6. Concentrating, looking and thinking carefully.
 
 - **Type:** Giongo (擬音語)
 - **Category:** Fire.
