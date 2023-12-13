@@ -4,7 +4,8 @@
 > 2. No moverse un solo paso del lugar y permanecer quieto.
 > 3. Estar concentrado, mirar y pensar con atención.
 > 4. Estar quieto sin mover el cuerpo.
-> 5. Mirar fijamente algo sin desviar la mirada. \n 6. Concentrarse, mirar y pensar detenidamente.
+> 5. Mirar fijamente algo sin desviar la mirada.
+> 6. Concentrarse, mirar y pensar detenidamente.
 
 - **Tipo:** Giongo (擬音語)
 - **Categoría:** Fuego.
