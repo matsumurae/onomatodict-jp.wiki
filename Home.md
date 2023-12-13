@@ -37,6 +37,7 @@ Welcome to Onomatodict wiki!
 ## J
 
 - [[Ji / ジッ (No audio)|ジッ---ji-(en)]]
+- [[Ji— / ジ— (No audio)|ジ—-ji—-(en)]]
 
 ## K
 
