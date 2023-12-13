@@ -48,6 +48,7 @@
 #### J
 
 - **ジッ** [[English|ジッ---ji-(en)]] · [[Español|ジッ---ji-(es)]]
+- **ジ—** [[English|ジ—-ji—-(en)]] · [[Español|ジ—-ji—-(es)]]
 
 #### K
 
