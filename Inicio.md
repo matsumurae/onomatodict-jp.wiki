@@ -37,6 +37,7 @@
 ## J
 
 - [[Ji / ジッ (Sin audio)|ジッ---ji-(es)]]
+- [[Ji— / ジ— (Sin audio)|ジ—-ji—-(es)]]
 
 ## K
 
