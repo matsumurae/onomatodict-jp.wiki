@@ -7,7 +7,7 @@
 
 - **Type:** Giongo (擬音語)
 - **Category:** —
-- **Onomatopoeia:** staring; be quiet without moving.
+- **Onomatopoeia:** staring.
 - **Equivalent:** staring at.
 - **Sources:**
   - http://sura-sura.com/archives/2432.html
