@@ -7,7 +7,7 @@
 
 - **Tipo:** Giongo (擬音語)
 - **Categoría:** —
-- **Onomatopeya:** mirar fijamente; quedarse quieto.
+- **Onomatopeya:** mirar fijamente.
 - **Equivalente:** mirar fijamente.
 - **Fuente:**
   - http://sura-sura.com/archives/2432.html
